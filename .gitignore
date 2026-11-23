@@ -22,3 +22,13 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local credentials
+.env
+.env.*
+
+# Local animation reviews and superseded masks
+docs/referencias/*.webm
+docs/referencias/vinheta-imagem-unica/
+docs/referencias/vinheta-organica/
+public/images/intro-masks/

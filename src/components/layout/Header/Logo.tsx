@@ -5,9 +5,15 @@ interface LogoProps {
 export default function Logo({ className = "" }: LogoProps) {
   return (
     <a href="#inicio" className={className}>
-      <span className="text-2xl font-bold text-[#005CAA]">
-        BELLO
-      </span>
+      <img
+        data-brand-logo
+        src="/images/bello-logo.png"
+        alt="Bello Comercial"
+        width={1064}
+        height={992}
+        fetchPriority="high"
+        className="block h-16 w-auto shrink-0"
+      />
     </a>
   );
 }

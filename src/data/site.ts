@@ -6,7 +6,26 @@ interface Partner {
 export const partners: Partner[] = [];
 export const showPartners = import.meta.env.DEV || partners.length > 0;
 
-export const navigation = [
+export const contactLink = { label: "Contato", href: "#contato" };
+
+interface ContactChannel {
+  label: string;
+  value: string;
+  href: string;
+}
+
+export const contactChannels: ContactChannel[] = [];
+
+export const quoteFormConfig = {
+  endpoint: "",
+  privacyPolicyUrl: "",
+  privacyAcknowledgementText:
+    "Li a Política de Privacidade e estou ciente do tratamento dos meus dados para esta solicitação.",
+  marketingConsentText:
+    "Quero receber comunicações comerciais da Bello Comercial.",
+};
+
+export const navigation: Array<{ label: string; href: string; available?: boolean }> = [
   {
     label: "Início",
     href: "#inicio",
@@ -24,11 +43,7 @@ export const navigation = [
     href: "#marcas",
     available: showPartners,
   },
-  {
-    label: "Contato",
-    href: "#contato",
-    available: false,
-  },
+  contactLink,
 ];
 
 export const company = {
