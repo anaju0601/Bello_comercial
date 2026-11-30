@@ -1,10 +1,12 @@
+import { siteHref } from "../../../utils/siteNavigation";
+
 interface LogoProps {
   className?: string;
 }
 
 export default function Logo({ className = "" }: LogoProps) {
   return (
-    <a href="#inicio" className={className}>
+    <a href={siteHref("#inicio")} className={className}>
       <img
         data-brand-logo
         src="/images/bello-logo.png"

@@ -1,0 +1,132 @@
+{
+  "edition": {
+    "id": "2026-12",
+    "label": { "pt": "Dezembro 2026", "en": "December 2026", "es": "Diciembre 2026" },
+    "sourceFile": "catbellocompleto30112026.pdf",
+    "pageCount": 131,
+    "sourceDate": "2026-11-30",
+    "versionNote": "Edição conforme capa. Data do arquivo informada pelo nome."
+  },
+  "categories": [
+    {
+      "id": "doces-especialidades", "number": "01", "family": "sweet", "start": 2, "end": 18, "coverPage": 6,
+      "crop": [0.27, 0.23, 0.56, 0.87],
+      "name": { "pt": "Doces & Especialidades", "en": "Sweets & Specialties", "es": "Dulces & Especialidades" },
+      "intro": { "pt": "Geleias, doces de frutas e doce de leite. Explore também a seleção de frutas secas e nuts desta edição.", "en": "Jams, fruit sweets and dulce de leche. Also discover the dried fruit and nut selection in this edition.", "es": "Mermeladas, dulces de frutas y dulce de leche. Descubre también la selección de frutos secos de esta edición." },
+      "keywords": ["geleia", "goiabada", "tesouro real", "amore", "dunorte", "zero açúcar", "frutas secas", "nuts"],
+      "chapters": [
+        { "start": 2, "end": 13, "name": { "pt": "Doces, geleias & compotas", "en": "Sweets, jams & preserves", "es": "Dulces, mermeladas & conservas" } },
+        { "start": 14, "end": 18, "name": { "pt": "Frutas secas & nuts", "en": "Dried fruit & nuts", "es": "Frutos secos" } }
+      ],
+      "previewPages": [4, 9, 15]
+    },
+    {
+      "id": "alfajores", "number": "02", "family": "sweet", "start": 19, "end": 22, "coverPage": 19,
+      "crop": [0.64, 0.12, 0.96, 0.89],
+      "name": { "pt": "Alfajores & Doce de Leite", "en": "Alfajores & Dulce de Leche", "es": "Alfajores & Dulce de Leche" },
+      "intro": { "pt": "Uma seleção para conhecer entre camadas de chocolate e doce de leite. Alfajores, brownies e apresentações desta edição.", "en": "Discover chocolate and dulce de leche in layers. Explore the alfajores, brownies and formats in this edition.", "es": "Descubre capas de chocolate y dulce de leche. Alfajores, brownies y presentaciones de esta edición." },
+      "keywords": ["odara", "milka", "brownie", "alfajor", "doce de leite"],
+      "chapters": [
+        { "start": 20, "end": 20, "name": { "pt": "Brownies & doce de leite", "en": "Brownies & dulce de leche", "es": "Brownies & dulce de leche" } },
+        { "start": 21, "end": 22, "name": { "pt": "Alfajores", "en": "Alfajores", "es": "Alfajores" } }
+      ],
+      "previewPages": [20, 21, 22]
+    },
+    {
+      "id": "biscoitos", "number": "03", "family": "sweet", "start": 23, "end": 36, "coverPage": 23,
+      "crop": [0.06, 0.51, 0.95, 0.89],
+      "name": { "pt": "Biscoitos, Cookies & Wafers", "en": "Biscuits, Cookies & Wafers", "es": "Galletas, Cookies & Wafers" },
+      "intro": { "pt": "Texturas e formatos para explorar: biscoitos, cookies, wafers e bolinhos reunidos em uma seleção visual.", "en": "Textures and formats to explore: biscuits, cookies, wafers and small cakes in a visual selection.", "es": "Texturas y formatos para explorar: galletas, cookies, wafers y pequeños pasteles en una selección visual." },
+      "keywords": ["lotus", "biscoff", "oreo", "nutella", "milka", "fiorella", "tedo", "bolos", "bolinhos"],
+      "chapters": [
+        { "start": 24, "end": 27, "name": { "pt": "Biscoitos & bolinhos", "en": "Biscuits & small cakes", "es": "Galletas & pequeños pasteles" } },
+        { "start": 28, "end": 31, "name": { "pt": "Milka & Nutella", "en": "Milka & Nutella", "es": "Milka & Nutella" } },
+        { "start": 32, "end": 36, "name": { "pt": "Wafers & outras seleções", "en": "Wafers & more selections", "es": "Wafers & otras selecciones" } }
+      ],
+      "previewPages": [24, 27, 33]
+    },
+    {
+      "id": "chocolates", "number": "04", "family": "chocolate", "start": 37, "end": 61, "coverPage": 37,
+      "crop": [0.09, 0.57, 0.94, 0.92],
+      "name": { "pt": "Chocolates & Bombons", "en": "Chocolates & Bonbons", "es": "Chocolates & Bombones" },
+      "intro": { "pt": "Tabletes, bombons e combinações de sabores. Percorra as marcas e apresentações de chocolate do catálogo.", "en": "Bars, bonbons and flavor combinations. Browse the chocolate brands and formats in the catalog.", "es": "Tabletas, bombones y combinaciones de sabores. Explora las marcas y presentaciones de chocolate del catálogo." },
+      "keywords": ["kitkat", "mars", "maltesers", "kinder", "reese", "milka", "toblerone", "goldkenn", "marzipan", "bombom"],
+      "chapters": [
+        { "start": 38, "end": 44, "name": { "pt": "Seleção de marcas", "en": "Brand selection", "es": "Selección de marcas" } },
+        { "start": 45, "end": 49, "name": { "pt": "Milka", "en": "Milka", "es": "Milka" } },
+        { "start": 50, "end": 61, "name": { "pt": "Tabletes, trufas & especialidades", "en": "Bars, truffles & specialties", "es": "Tabletas, trufas & especialidades" } }
+      ],
+      "previewPages": [38, 42, 57]
+    },
+    {
+      "id": "balas-chicletes", "number": "05", "family": "chocolate", "start": 62, "end": 73, "coverPage": 62,
+      "crop": [0.06, 0.66, 0.63, 0.91],
+      "name": { "pt": "Balas & Chicletes", "en": "Candy & Chewing Gum", "es": "Caramelos & Chicles" },
+      "intro": { "pt": "Balas, gomas e chicletes em diferentes sabores e apresentações. Veja os detalhes de cada linha nas páginas originais.", "en": "Candy, gummies and chewing gum in different flavors and formats. Find each line’s details on the original pages.", "es": "Caramelos, gomitas y chicles en distintos sabores y presentaciones. Consulta los detalles en las páginas originales." },
+      "keywords": ["peelerz", "fini", "flipi", "kizandy", "bubbaloo", "trident", "chiclets", "menta"],
+      "chapters": [
+        { "start": 63, "end": 70, "name": { "pt": "Balas & gomas", "en": "Candy & gummies", "es": "Caramelos & gomitas" } },
+        { "start": 71, "end": 73, "name": { "pt": "Chicletes", "en": "Chewing gum", "es": "Chicles" } }
+      ],
+      "previewPages": [63, 67, 73]
+    },
+    {
+      "id": "doces-divertidos", "number": "06", "family": "chocolate", "start": 74, "end": 90, "coverPage": 74,
+      "crop": [0.05, 0.77, 0.95, 0.94],
+      "name": { "pt": "Doces Divertidos", "en": "Playful Sweets", "es": "Dulces Divertidos" },
+      "intro": { "pt": "Cores, personagens e formatos que convidam à descoberta. Explore pirulitos, gomas e doces com apresentações divertidas.", "en": "Colors, characters and formats to discover. Explore lollipops, gummies and sweets with playful presentations.", "es": "Colores, personajes y formatos para descubrir. Explora paletas, gomitas y dulces con presentaciones divertidas." },
+      "keywords": ["minecraft", "bob esponja", "nerds", "pirulito", "kids", "chupa", "gomas"],
+      "chapters": [
+        { "start": 75, "end": 80, "name": { "pt": "Personagens & sabores", "en": "Characters & flavors", "es": "Personajes & sabores" } },
+        { "start": 81, "end": 90, "name": { "pt": "Pirulitos & formatos", "en": "Lollipops & formats", "es": "Paletas & formatos" } }
+      ],
+      "previewPages": [75, 80, 82]
+    },
+    {
+      "id": "sabores-do-mundo", "number": "07", "family": "world", "start": 91, "end": 104, "coverPage": 91,
+      "crop": [0.08, 0.73, 0.93, 0.9],
+      "name": { "pt": "Sabores do Mundo", "en": "Flavors of the World", "es": "Sabores del Mundo" },
+      "intro": { "pt": "Uma viagem pelas páginas: chás, maple syrup, snacks, conservas e geleias. Conheça a seleção reunida nesta edição.", "en": "A journey through the pages: teas, maple syrup, snacks, preserves and jams. Discover this edition’s selection.", "es": "Un viaje por las páginas: tés, maple syrup, snacks, conservas y mermeladas. Descubre la selección de esta edición." },
+      "keywords": ["kruger", "maple", "prisca", "lorenz", "snacks", "chá", "grissini", "molho", "conservas"],
+      "chapters": [
+        { "start": 92, "end": 94, "name": { "pt": "Doces, chás & maple", "en": "Sweets, teas & maple", "es": "Dulces, tés & maple" } },
+        { "start": 95, "end": 100, "name": { "pt": "Snacks & aperitivos", "en": "Snacks & appetizers", "es": "Snacks & aperitivos" } },
+        { "start": 101, "end": 104, "name": { "pt": "Molhos, conservas & geleias", "en": "Sauces, preserves & jams", "es": "Salsas, conservas & mermeladas" } }
+      ],
+      "previewPages": [94, 97, 103]
+    },
+    {
+      "id": "cervejas", "number": "08", "family": "drink", "start": 105, "end": 120, "coverPage": 105,
+      "crop": [0.06, 0.15, 0.48, 0.85],
+      "name": { "pt": "Cervejas & Chopp", "en": "Beer & Draft Beer", "es": "Cervezas & Chopp" },
+      "intro": { "pt": "Cervejas em garrafas, latas, chopp e kits com copos. Explore as apresentações e os detalhes no catálogo original.", "en": "Bottled and canned beer, draft beer and glassware sets. Explore the formats and details in the original catalog.", "es": "Cervezas en botellas, latas, chopp y kits con vasos. Explora las presentaciones en el catálogo original." },
+      "keywords": ["pilsner", "urquell", "delirium", "benediktiner", "maniacs", "brooklyn", "zillertal", "copos", "kits"],
+      "chapters": [
+        { "start": 106, "end": 116, "name": { "pt": "Cervejas & chopp", "en": "Beer & draft beer", "es": "Cervezas & chopp" } },
+        { "start": 117, "end": 120, "name": { "pt": "Kits & copos", "en": "Sets & glassware", "es": "Kits & vasos" } }
+      ],
+      "previewPages": [108, 110, 118]
+    },
+    {
+      "id": "refrigerantes-sucos", "number": "09", "family": "drink", "start": 121, "end": 128, "coverPage": 121,
+      "crop": [0.08, 0.48, 0.93, 0.9],
+      "name": { "pt": "Refrigerantes & Sucos", "en": "Soft Drinks & Juices", "es": "Refrescos & Jugos" },
+      "intro": { "pt": "Sucos, néctares, chás e refrigerantes. Descubra os sabores e os formatos apresentados nesta edição.", "en": "Juices, nectars, teas and soft drinks. Discover the flavors and formats presented in this edition.", "es": "Jugos, néctares, tés y refrescos. Descubre los sabores y formatos de esta edición." },
+      "keywords": ["suvalan", "hey suhl", "mimu", "guaraná jesus", "cajuína", "néctar", "suco"],
+      "chapters": [
+        { "start": 122, "end": 124, "name": { "pt": "Sucos & néctares", "en": "Juices & nectars", "es": "Jugos & néctares" } },
+        { "start": 125, "end": 128, "name": { "pt": "Chás & refrigerantes", "en": "Teas & soft drinks", "es": "Tés & refrescos" } }
+      ],
+      "previewPages": [122, 125, 127]
+    },
+    {
+      "id": "vinhos", "number": "10", "family": "drink", "start": 129, "end": 130, "coverPage": 129,
+      "crop": [0.035, 0.27, 0.29, 0.89],
+      "name": { "pt": "Vinhos", "en": "Wines", "es": "Vinos" },
+      "intro": { "pt": "Conheça o vinho tinto Matrai Pinot Noir apresentado nesta edição, com seus dados de embalagem e código na página original.", "en": "Discover the Matrai Pinot Noir red wine in this edition, with its packaging and code on the original page.", "es": "Conoce el vino tinto Matrai Pinot Noir de esta edición, con su presentación y código en la página original." },
+      "keywords": ["matrai", "pinot noir", "vinho tinto"],
+      "chapters": [],
+      "previewPages": [130]
+    }
+  ]
+}

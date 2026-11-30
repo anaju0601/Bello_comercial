@@ -1,0 +1,110 @@
+{
+  "edition": "2026-12",
+  "sourceSha256": "c20c67ba73252ab81b6c9b5383c8dcae07b0c6c874c32b125ebd1dc90b09c9b4",
+  "sourceBytes": 31171592,
+  "pageCount": 131,
+  "pageWidth": 1800,
+  "reader": "lazy page images; original PDF available on request",
+  "editorialImages": [
+    {
+      "id": "doces-especialidades",
+      "sourcePage": 6,
+      "crop": [
+        0.27,
+        0.23,
+        0.56,
+        0.87
+      ]
+    },
+    {
+      "id": "alfajores",
+      "sourcePage": 19,
+      "crop": [
+        0.64,
+        0.12,
+        0.96,
+        0.89
+      ]
+    },
+    {
+      "id": "biscoitos",
+      "sourcePage": 23,
+      "crop": [
+        0.06,
+        0.51,
+        0.95,
+        0.89
+      ]
+    },
+    {
+      "id": "chocolates",
+      "sourcePage": 37,
+      "crop": [
+        0.09,
+        0.57,
+        0.94,
+        0.92
+      ]
+    },
+    {
+      "id": "balas-chicletes",
+      "sourcePage": 62,
+      "crop": [
+        0.06,
+        0.66,
+        0.63,
+        0.91
+      ]
+    },
+    {
+      "id": "doces-divertidos",
+      "sourcePage": 74,
+      "crop": [
+        0.05,
+        0.77,
+        0.95,
+        0.94
+      ]
+    },
+    {
+      "id": "sabores-do-mundo",
+      "sourcePage": 91,
+      "crop": [
+        0.08,
+        0.73,
+        0.93,
+        0.9
+      ]
+    },
+    {
+      "id": "cervejas",
+      "sourcePage": 105,
+      "crop": [
+        0.06,
+        0.15,
+        0.48,
+        0.85
+      ]
+    },
+    {
+      "id": "refrigerantes-sucos",
+      "sourcePage": 121,
+      "crop": [
+        0.08,
+        0.48,
+        0.93,
+        0.9
+      ]
+    },
+    {
+      "id": "vinhos",
+      "sourcePage": 129,
+      "crop": [
+        0.035,
+        0.27,
+        0.29,
+        0.89
+      ]
+    }
+  ]
+}

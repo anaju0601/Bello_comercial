@@ -2,6 +2,7 @@ import { company, showPartners } from "../../../data/site";
 import Container from "../../ui/Container";
 import FooterContact from "./FooterContact";
 import FooterLinks from "./FooterLinks";
+import { siteHref } from "../../../utils/siteNavigation";
 
 const companyLinks = [
   { label: "Sobre a Bello", href: "#sobre" },
@@ -18,7 +19,7 @@ export default function Footer() {
       <Container>
         <div className="grid gap-8 lg:grid-cols-[1fr_3fr]">
           <a
-            href="#inicio"
+            href={siteHref("#inicio")}
             className="w-fit self-start rounded-sm text-2xl font-bold text-white focus-visible:outline-2 focus-visible:outline-offset-4"
           >
             {company.name}

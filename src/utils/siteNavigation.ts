@@ -1,0 +1,11 @@
+export const catalogPath = "/catalogo";
+
+export function isCatalogPath(pathname = window.location.pathname) {
+  return pathname.replace(/\/(?:index\.html)?$/, "") === catalogPath;
+}
+
+// Section ids remain relative on the institutional page. In the catalog they
+// must return to the homepage instead of being interpreted as catalog routes.
+export function siteHref(href: string) {
+  return isCatalogPath() && href.startsWith("#") ? `/${href}` : href;
+}

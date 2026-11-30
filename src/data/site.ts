@@ -39,6 +39,10 @@ export const navigation: Array<{ label: string; href: string; available?: boolea
     href: "#produtos",
   },
   {
+    label: "Catálogo",
+    href: "/catalogo",
+  },
+  {
     label: "Marcas",
     href: "#marcas",
     available: showPartners,

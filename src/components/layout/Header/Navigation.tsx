@@ -1,5 +1,6 @@
 import { navigation } from "../../../data/site";
 import NavItem from "./NavItem";
+import { isCatalogPath, siteHref } from "../../../utils/siteNavigation";
 
 interface NavigationProps {
   id?: string;
@@ -14,7 +15,7 @@ export default function Navigation({ id, className, hidden, onNavigate }: Naviga
   return (
     <nav id={id} aria-label="Navegação principal" className={className} hidden={hidden}>
       {availableNavigation.map((item) => (
-        <NavItem key={item.href} href={item.href} onClick={onNavigate}>
+        <NavItem key={item.href} href={siteHref(item.href)} onClick={onNavigate} aria-current={item.href === "/catalogo" && isCatalogPath() ? "page" : undefined}>
           {item.label}
         </NavItem>
       ))}

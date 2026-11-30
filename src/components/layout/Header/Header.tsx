@@ -2,6 +2,7 @@ import Button from "../../ui/Button";
 import Container from "../../ui/Container";
 
 import { company, contactLink } from "../../../data/site";
+import { siteHref } from "../../../utils/siteNavigation";
 
 import Logo from "./Logo";
 import MobileMenu from "./MobileMenu";
@@ -16,7 +17,7 @@ export default function Header() {
         <Navigation className="hidden items-center gap-8 lg:flex" />
 
         <div className="flex items-center gap-2">
-          <Button href={contactLink.href} className="max-sm:px-3">{company.cta}</Button>
+          <Button href={siteHref(contactLink.href)} className="max-sm:px-3">{company.cta}</Button>
           <MobileMenu />
         </div>
       </Container>
