@@ -20,6 +20,16 @@ Os dois checkboxes começam desmarcados. A ciência sobre a política é obrigat
 
 Cada canal precisa de um valor oficial para apresentação e de seu link real. Usar protocolo `tel:` para telefone, URL oficial de conversa para WhatsApp e `mailto:` para e-mail. Os cartões sem dados aparecem apenas em desenvolvimento. O rodapé direciona para a seção de contato.
 
+Canais informados pela cliente: telefone **3878-2801** (link com DDD 11), WhatsApp **(11) 91478-5744**, **comercial@bellocomercialsp.com.br** e **contato@bellocomercialsp.com.br**. Os dois e-mails compartilham o grupo E-mail, com links separados. O layout empilha rótulos e valores em telas pequenas para preservar a legibilidade.
+
+## Consulta de localidade pelo mapa
+
+O campo opcional `serviceLocation` (Cidade/localidade de atendimento) aparece no início do formulário e pode ser editado. O botão Consultar atendimento, na seção Regiões, preenche esse campo e navega para `#contato`, com foco e enquadramento do campo. Nome, empresa, telefone, e-mail, mensagem e consentimentos já preenchidos são preservados.
+
+O estado compartilhado fica em `App.tsx`; não há gravação em armazenamento local nem inclusão da cidade na URL. Uma nova consulta substitui somente a localidade. Referências submunicipais são mantidas no texto, por exemplo Monte Verde — Camanducaia / MG. Uma consulta não confirma cobertura atual.
+
+`src/utils/coverageInquiry.ts` formata a localidade e acrescenta seu contexto à mensagem enviada, mantendo intacto o texto editável do cliente. Isso também permite que integrações que encaminhem apenas `message` recebam a localidade. A carga JSON inclui `serviceLocation` separadamente. Não foi alterada a configuração de ativação do envio.
+
 ## Integração de envio
 
 O adaptador fica em `src/services/quoteRequests.ts`. A configuração inicial do endpoint está vazia. Nessa condição, o formulário valida os campos e informa que o envio está indisponível. Não faz uma requisição nem apresenta confirmação de recebimento.
@@ -32,6 +42,7 @@ O contrato proposto utiliza POST com `Content-Type: application/json` e os campo
 | `company` | string |
 | `phone` | string |
 | `email` | string |
+| `serviceLocation` | string, podendo estar vazia |
 | `message` | string, podendo estar vazia |
 | `privacyAcknowledged` | boolean |
 | `marketingOptIn` | boolean |
@@ -47,7 +58,7 @@ Uma resposta HTTP de erro, JSON inválido, ausência de confirmação explícita
 
 O botão e os controles ficam desabilitados durante uma requisição. Uma proteção adicional impede submissões simultâneas. Os dados permanecem na memória da página. Atualizar ou fechar a página descarta o preenchimento.
 
-As validações do navegador incluem nome com pelo menos dois caracteres e uma letra, empresa preenchida, telefone com 10 a 15 dígitos e separadores usuais, e-mail com usuário e domínio e ciência da política quando disponível. Os limites de entrada são 120 caracteres para nome, 160 para empresa, 30 para telefone, 254 para e-mail e 3000 para mensagem.
+As validações do navegador incluem nome com pelo menos dois caracteres e uma letra, empresa preenchida, telefone com 10 a 15 dígitos e separadores usuais, e-mail com usuário e domínio e ciência da política quando disponível. Os limites de entrada são 120 caracteres para nome, 160 para empresa, 30 para telefone, 254 para e-mail, 180 para localidade e 3000 para o texto da mensagem. O contexto da localidade é acrescentado a `message` no envio; o servidor deve aceitar esse prefixo adicional.
 
 Confirmar o contrato com o fornecedor da API. Se a API escolhida tiver outro formato, adaptar o serviço antes de ativá-lo. Ela deve validar os dados novamente, controlar abuso, registrar a versão dos textos e as escolhas recebidas e encaminhar ou armazenar as solicitações. O responsável pelo servidor deve definir proteção contra duplicatas e a política de repetição de tentativas.
 

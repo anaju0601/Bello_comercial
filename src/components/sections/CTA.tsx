@@ -11,7 +11,7 @@ export default function CTA() {
             Vamos conversar sobre seu negócio?
           </h2>
           <p className="mt-4 text-base leading-7 text-blue-50">
-            Fale com a Bello Comercial sobre os produtos que você procura para sua loja ou revenda.
+            Fale com a BELLO Comercial sobre os produtos que você procura para sua loja ou revenda.
           </p>
           <Button href={contactLink.href} variant="inverse" className="mt-7">
             {company.cta}

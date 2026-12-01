@@ -6,8 +6,9 @@ import FooterLinks from "./FooterLinks";
 import { siteHref } from "../../../utils/siteNavigation";
 
 const companyLinks = [
-  { label: "Sobre a Bello", href: "#sobre" },
+  { label: "Sobre a BELLO", href: "#sobre" },
   { label: "Nossa estrutura", href: "#estrutura" },
+  { label: "Regiões atendidas", href: "#regioes" },
   { label: "Processo comercial", href: "#processo" },
   { label: "Marcas e parceiros", href: "#marcas" },
 ];

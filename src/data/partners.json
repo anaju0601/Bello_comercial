@@ -1,0 +1,1353 @@
+[
+  {
+    "id": "tesouro-real",
+    "name": "Tesouro Real",
+    "catalogPages": [
+      2,
+      3,
+      6,
+      9,
+      11,
+      12
+    ],
+    "logo": "/images/partners/tesouro-real.webp",
+    "logoSource": "https://rbalimentos.com.br/wp-content/uploads/sb-instagram-feed-images/tesourorealgourmet.webp",
+    "width": 150,
+    "height": 150,
+    "sha256": "cd58e983177ade0df009fb2bbe50987c31e34078e36457260797e86980bc059a",
+    "shape": "compact",
+    "researchRound": 2,
+    "surface": "white",
+    "showInShowcase": true
+  },
+  {
+    "id": "amore",
+    "name": "RB Amore",
+    "catalogPages": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      13
+    ],
+    "logo": "/images/partners/amore.webp",
+    "logoSource": "https://rbalimentos.com.br/wp-content/uploads/sb-instagram-feed-images/rbamoreoficial.webp",
+    "width": 150,
+    "height": 150,
+    "sha256": "802e58f92b3185dc2b825c5529ae041867c10785ec287805a1af89cfdbc0c544",
+    "shape": "compact",
+    "researchRound": 2,
+    "showInShowcase": true
+  },
+  {
+    "id": "dunorte",
+    "name": "Dunorte",
+    "catalogPages": [
+      15,
+      16,
+      17,
+      18
+    ],
+    "logo": "/images/partners/dunorte.png",
+    "logoSource": "https://acdn-us.mitiendanube.com/stores/007/057/866/media/56e5f768-dunortelogo/original/480.png",
+    "width": 480,
+    "height": 202,
+    "sha256": "cc8f405ab833ee1bb0e2471eb1c3809e0c85bb646c5300a92d385ae307585bd0",
+    "shape": "regular",
+    "showInShowcase": true
+  },
+  {
+    "id": "cajumil",
+    "name": "Cajumil",
+    "catalogPages": [
+      17
+    ],
+    "logo": "/images/partners/cajumil.png",
+    "logoSource": "https://usibras.com/wp-content/uploads/2023/09/usibrass-cajumil.png",
+    "width": 106,
+    "height": 67,
+    "sha256": "c17a688e68a1795a30afeb1a5e1d851114dab60892c83a7c68ee998967627671",
+    "shape": "regular",
+    "researchRound": 2,
+    "showInShowcase": true
+  },
+  {
+    "id": "odara",
+    "name": "Odara",
+    "catalogPages": [
+      20,
+      21
+    ],
+    "logo": "/images/partners/odara.svg",
+    "logoSource": "https://cdn.vnda.com.br/alfajoresodara/2023/09/28/11_9_3_317_ODA_Rebranding_Visual_AssinaturaPrincipal_Site2.svg?v=1695910520",
+    "width": 618.8,
+    "height": 465.2,
+    "sha256": "d125c8a53ba2d94fc4b7daa496d12b356e3cfbcbf7028c4a6c58dbc123597e94",
+    "shape": "regular",
+    "showInShowcase": true
+  },
+  {
+    "id": "milka",
+    "name": "Milka",
+    "catalogPages": [
+      22,
+      28,
+      29,
+      30,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "logo": "/images/partners/milka.svg",
+    "logoSource": "https://images.ctfassets.net/kd36ds6oakm7/5Bf25pgFQ22hwSajbmqYG9/09370e2a96a2c44b248eeaa49c7e79bb/Milka_Logo.svg?q=40",
+    "width": 126.0,
+    "height": 62.0,
+    "sha256": "8756ddbe3935e08fb18898be6e4b21df83be636fe8be65204062e45c3705a0db",
+    "shape": "regular",
+    "surface": "dark",
+    "showInShowcase": true
+  },
+  {
+    "id": "freddi",
+    "name": "Freddi",
+    "catalogPages": [
+      24
+    ],
+    "logo": "/images/partners/freddi.png",
+    "logoSource": "https://incarti.freddi.it/TechInfo/imgs/FreddiLOGO.zip",
+    "width": 1417,
+    "height": 1245,
+    "sha256": "0c7bb223c605abbd81bb53d4f2de44997ba9883659f9b5052a6edbf70c5c84f1",
+    "shape": "compact",
+    "researchRound": 2,
+    "assetNote": "Composição RGBA do PSD oficial do media kit convertida para PNG, sem redesenho.",
+    "showInShowcase": true
+  },
+  {
+    "id": "baileys",
+    "name": "Baileys",
+    "catalogPages": [
+      24
+    ],
+    "logo": "/images/partners/baileys.svg",
+    "logoSource": "https://www.baileys.com/images/baileys-logo.svg",
+    "width": 193.0,
+    "height": 81.0,
+    "sha256": "f826d5218493dc6c2638b5b027347d21579c0eb9345e5977d793c92ecac931d4",
+    "shape": "regular",
+    "showInShowcase": true
+  },
+  {
+    "id": "teds",
+    "name": "Teds",
+    "catalogPages": [
+      25,
+      33
+    ],
+    "showInShowcase": false,
+    "exclusionReason": "Encontradas embalagens de cookies e homônimos de outros segmentos; nenhum arquivo independente com identidade confirmada."
+  },
+  {
+    "id": "lotus",
+    "name": "Lotus Biscoff",
+    "catalogPages": [
+      26,
+      27,
+      45
+    ],
+    "checkedSource": "https://www.biscoff.com/gb",
+    "logo": "/images/partners/lotus.svg",
+    "logoSource": "https://www.biscoff.com/gb",
+    "width": 171.0,
+    "height": 78.0,
+    "shape": "regular",
+    "sha256": "082f1f33e637dad008a34dddaeac3edb21195b0718b835f880d9346c38811aef",
+    "surface": "dark",
+    "showInShowcase": true
+  },
+  {
+    "id": "millennium",
+    "name": "Millennium",
+    "catalogPages": [
+      32,
+      44,
+      56
+    ],
+    "checkedSource": "https://millennium.dp.ua/en/",
+    "showInShowcase": false,
+    "exclusionReason": "Site e materiais oficiais pesquisados; a imagem de coleção obtida é uma fotografia de embalagens, não um logo independente."
+  },
+  {
+    "id": "fiorella",
+    "name": "Fiorella",
+    "catalogPages": [
+      32,
+      54
+    ],
+    "logo": "/images/partners/fiorella.svg",
+    "logoSource": "https://elvan.com/wp-content/uploads/2024/05/FIORELLA2024KATALOG-4.pdf#page=1",
+    "width": 330.0,
+    "height": 147.0,
+    "sha256": "0f20f24dc939b1a9ade748031df00f90aedc898ad9480f2d270ae35c7c1f030e",
+    "shape": "regular",
+    "researchRound": 2,
+    "surface": "dark",
+    "assetNote": "Caminhos vetoriais brancos extraídos do PDF oficial, com coordenadas e transformações preservadas; fundo editorial não incluído.",
+    "showInShowcase": true
+  },
+  {
+    "id": "beautiful-denmark",
+    "name": "Beautiful Denmark",
+    "catalogPages": [
+      33
+    ],
+    "showInShowcase": false,
+    "exclusionReason": "Referências de biscoitos em lata localizadas; sem arquivo independente confiável da identidade presente no catálogo."
+  },
+  {
+    "id": "baker-shop",
+    "name": "Baker Shop",
+    "catalogPages": [
+      33
+    ],
+    "identityNote": "Família/decoração de lata identificada no catálogo Jacobsens; não é um fabricante independente.",
+    "showInShowcase": false,
+    "exclusionReason": "Família/decoração de latas Jacobsens. Logos de padarias homônimas não correspondem ao produto."
+  },
+  {
+    "id": "vieira",
+    "name": "Vieira de Castro",
+    "catalogPages": [
+      34,
+      35
+    ],
+    "logo": "/images/partners/vieira.png",
+    "logoSource": "https://gruponabeiro.com/app/uploads/2020/05/marcas-representadas_vieira_logo.png",
+    "width": 400,
+    "height": 360,
+    "sha256": "12d38a3af06d070302ebc1c765348fef2e10048a1b550125dc8441733236496f",
+    "shape": "compact",
+    "researchRound": 2,
+    "showInShowcase": true
+  },
+  {
+    "id": "oreo",
+    "name": "Oreo",
+    "catalogPages": [
+      28,
+      36,
+      46,
+      47,
+      48,
+      49
+    ],
+    "checkedSource": "https://www.oreo.com/",
+    "logo": "/images/partners/oreo.png",
+    "logoSource": "https://images.ctfassets.net/zo243s55pyir/5iOobhpfjRiKPyLBNH4loZ/3848ba1a01f0bf30c3a608d4584a7936/Oreo.png",
+    "sourceWebsite": "https://www.mondelezinternational.com/our-brands/",
+    "width": 207,
+    "height": 103,
+    "shape": "regular",
+    "sha256": "044a299ecb575653686d73f5a54301219fc55507d8e23dc13982e314b7c25700",
+    "showInShowcase": true
+  },
+  {
+    "id": "nutella",
+    "name": "Nutella",
+    "catalogPages": [
+      31
+    ],
+    "logo": "/images/partners/nutella.png",
+    "logoSource": "https://www.nutella.com/br/brands/nutella/themes/custom/nutella_theme/logo.png?t=1795106389",
+    "width": 814,
+    "height": 240,
+    "sha256": "1dff01c2a9f4d3371542350a7ac54b8d69e3e7664eb6ea8cb71e035681aaa92e",
+    "shape": "wide",
+    "showInShowcase": true
+  },
+  {
+    "id": "kitkat",
+    "name": "KitKat",
+    "catalogPages": [
+      38
+    ],
+    "logo": "/images/partners/kitkat.svg",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Logo_of_the_KitKat.svg",
+    "width": 129.53,
+    "height": 84.97,
+    "sha256": "5be1f90eeb290459c353e6bda93d89b604dbec2ee21cb7ce4cda71f8a9995a78",
+    "shape": "regular",
+    "researchRound": 2,
+    "showInShowcase": true
+  },
+  {
+    "id": "nestle",
+    "name": "Nestlé",
+    "catalogPages": [
+      38
+    ],
+    "logo": "/images/partners/nestle.svg",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/5/50/Nestle_textlogo_blue.svg",
+    "width": 300.0,
+    "height": 82.413406,
+    "sha256": "7f24c7034910b38e0ecfd3adc88c6b88a2c76a53c4ea89ab22ce763b4c8005f3",
+    "shape": "wide",
+    "researchRound": 2,
+    "showInShowcase": true
+  },
+  {
+    "id": "mars",
+    "name": "Mars",
+    "catalogPages": [
+      39
+    ],
+    "checkedSource": "https://www.marsbar.co.uk/",
+    "logo": "/images/partners/mars.png",
+    "logoSource": "https://www.marsbar.co.uk/sites/g/files/fnmzdf646/files/Mars_Logo_TransparentBG.png",
+    "width": 2178,
+    "height": 863,
+    "shape": "regular",
+    "sha256": "5df2be4794965a2497a60e141c40b4dd066e5313d187dd7cb64dc0b6a26341e4",
+    "showInShowcase": true
+  },
+  {
+    "id": "maltesers",
+    "name": "Maltesers",
+    "catalogPages": [
+      39
+    ],
+    "checkedSource": "https://www.maltesers.co.uk/",
+    "logo": "/images/partners/maltesers.svg",
+    "logoSource": "https://www.maltesers.co.uk/sites/g/files/fnmzdf601/files/2024-07/maltesers_logo_0.svg",
+    "width": 178.8,
+    "height": 170.1,
+    "shape": "compact",
+    "sha256": "651cfaa451e7b6e5b457165d677eafa35035463a4ffaea8207e8f1d1178b040e",
+    "surface": "dark",
+    "showInShowcase": true
+  },
+  {
+    "id": "hanuta",
+    "name": "Hanuta",
+    "catalogPages": [
+      39
+    ],
+    "logo": "/images/partners/hanuta.png",
+    "logoSource": "https://www.hanuta.de/img/brand/hanuta-logo-slanted.png",
+    "width": 272,
+    "height": 139,
+    "sha256": "81e0e46ce128386e1f7fd390d75d53bbe1c8de501fd88ddd59b9e2a12e8cd210",
+    "shape": "regular",
+    "showInShowcase": true
+  },
+  {
+    "id": "kinder",
+    "name": "Kinder",
+    "catalogPages": [
+      40
+    ],
+    "logo": "/images/partners/kinder.png",
+    "logoSource": "https://www.kinder.com/br/sites/kinder_br/files/kinder-logo-sm-uk.png?t=1794304838",
+    "width": 340,
+    "height": 165,
+    "sha256": "b52fb4c47754fbcb0bf6abd9183bf588960cf9715ffb280b05c6313e5b94d48d",
+    "shape": "regular",
+    "sourceWebsite": "https://www.kinder.com/br/pt/",
+    "showInShowcase": true
+  },
+  {
+    "id": "ferrero",
+    "name": "Ferrero",
+    "catalogPages": [
+      40
+    ],
+    "logo": "/images/partners/ferrero.svg",
+    "logoSource": "https://www.hanuta.de/img/brand/ferrero-logo-b.svg",
+    "width": 127.0,
+    "height": 16.0,
+    "sha256": "a7ece3ed0915796cfa817dfeee44e364251b6b27807a9fd1f2ce861e759fcabe",
+    "shape": "wide",
+    "surface": "dark",
+    "showInShowcase": true
+  },
+  {
+    "id": "amelzi",
+    "name": "AMEIzi",
+    "catalogPages": [
+      41
+    ],
+    "aliases": [
+      "Amelzi",
+      "Ameizi"
+    ],
+    "identityNote": "Nome confirmado na embalagem da página 41 e na loja oficial loja.ameizi.com.br.",
+    "logo": "/images/partners/amelzi.webp",
+    "logoSource": "https://dcdn-us.mitiendanube.com/stores/001/770/341/themes/common/logo-2103684737-1634053958-95170a9cb6524ad6a081845d2770fe311634053958-480-0.webp",
+    "width": 296,
+    "height": 172,
+    "sha256": "c2f45733c19196ac5469db6df79347117143fafce7fbe8e2839255095f8e6ee5",
+    "shape": "regular",
+    "researchRound": 2,
+    "showInShowcase": true
+  },
+  {
+    "id": "goldkenn",
+    "name": "Goldkenn",
+    "catalogPages": [
+      42
+    ],
+    "logo": "/images/partners/goldkenn.png",
+    "logoSource": "https://goldkenn.com/wp-content/uploads/2026/09/GK_logo2025-gold-1.png",
+    "width": 1984,
+    "height": 588,
+    "sha256": "7c1021c37f532f1e41a154e854f4a85eccf3dc1672d60bda9cb5e8f7f25c67f2",
+    "shape": "wide",
+    "surface": "dark",
+    "showInShowcase": true
+  },
+  {
+    "id": "jack-daniels",
+    "name": "Jack Daniel’s",
+    "catalogPages": [
+      42
+    ],
+    "logo": "/images/partners/jack-daniels.svg",
+    "logoSource": "https://www.jackdaniels.com/",
+    "width": 226.0,
+    "height": 139.0,
+    "sha256": "1be912265034f07ec7e5c2de16da15d530b5fdb742317675c3e94ba1024b600e",
+    "shape": "regular",
+    "researchRound": 2,
+    "surface": "dark",
+    "showInShowcase": true
+  },
+  {
+    "id": "reeses",
+    "name": "Reese’s",
+    "catalogPages": [
+      43
+    ],
+    "checkedSource": "https://www.hersheyland.com/reeses",
+    "logo": "/images/partners/reeses.svg",
+    "logoSource": "https://www.hersheyland.com/content/dam/hersheyland/en-us/life-style/brands/reeses/reeses-logo.svg",
+    "width": 841.9,
+    "height": 352.3,
+    "shape": "regular",
+    "sha256": "0eb52e312e8c33f3af03af56e45b0c719839527b78e529675a65d9510957a9f8",
+    "showInShowcase": true
+  },
+  {
+    "id": "tuc",
+    "name": "TUC",
+    "catalogPages": [
+      46
+    ],
+    "logo": "/images/partners/tuc.png",
+    "logoSource": "https://images.ctfassets.net/zo243s55pyir/1lOuTLR1Ci4xlmiiWDveYA/306e3dbdf2533a72a38633c1b021bb03/TUC.png",
+    "sourceWebsite": "https://www.mondelezinternational.com/our-brands/",
+    "width": 591,
+    "height": 490,
+    "shape": "compact",
+    "sha256": "75052f1cc648e62915fe7e577a39d953df9e319dbe3ceabb9b6bf8061d09255c",
+    "showInShowcase": true
+  },
+  {
+    "id": "lu",
+    "name": "LU",
+    "catalogPages": [
+      47
+    ],
+    "logo": "/images/partners/lu.png",
+    "logoSource": "https://images.ctfassets.net/zo243s55pyir/7dYQ4oJSUAfIQOqdWSIieH/a3822b676d037b1600d4d0c95c420c73/LU.png",
+    "sourceWebsite": "https://www.mondelezinternational.com/our-brands/",
+    "width": 142,
+    "height": 185,
+    "shape": "compact",
+    "sha256": "48561487b5ab1429f1dfee3b90a5ba2a926af74f488d88e180a1def28d74dad3",
+    "showInShowcase": true
+  },
+  {
+    "id": "hollander",
+    "name": "Hollander",
+    "catalogPages": [
+      50
+    ],
+    "checkedSource": "https://madebyhollander.com/",
+    "showInShowcase": false,
+    "exclusionReason": "Marca de chocolates da Florestal confirmada; o logo homônimo de bebidas dos EUA foi descartado."
+  },
+  {
+    "id": "pop-kiss",
+    "name": "Pop Kiss",
+    "catalogPages": [
+      51,
+      52
+    ],
+    "showInShowcase": false,
+    "exclusionReason": "Materiais de relançamento e embalagens encontrados; não obtido logo independente com qualidade verificável."
+  },
+  {
+    "id": "belgian",
+    "name": "The Belgian",
+    "catalogPages": [
+      53,
+      59
+    ],
+    "logo": "/images/partners/belgian.svg",
+    "logoSource": "https://www.thebelgian.com/site/data/assets/images/logo.svg",
+    "width": 198.534,
+    "height": 100.122,
+    "sha256": "dda9dc5afafe051ed679f9aaa6370dfcc2b34146221667f13cd882ef6c439502",
+    "shape": "regular",
+    "surface": "dark",
+    "showInShowcase": true
+  },
+  {
+    "id": "favoras",
+    "name": "Favora’s",
+    "catalogPages": [
+      55
+    ],
+    "aliases": [
+      "Favoras"
+    ],
+    "identityNote": "Nomenclatura comercial Favora’s confirmada nas referências da Brand Masters.",
+    "showInShowcase": false,
+    "exclusionReason": "Identidade Favora’s da Brand Masters confirmada; disponíveis apenas imagens de produtos nas fontes consultadas."
+  },
+  {
+    "id": "goplana",
+    "name": "Goplana",
+    "catalogPages": [
+      55
+    ],
+    "checkedSource": "https://www.goplana.pl/",
+    "logo": "/images/partners/goplana.svg",
+    "logoSource": "https://www.goplana.pl/",
+    "width": 74,
+    "height": 42,
+    "shape": "regular",
+    "sha256": "2452cd17d13a9c78c03775f04aa7d0f2e3f5cddea2b450ad9bdea0488146b436",
+    "surface": "dark",
+    "showInShowcase": true
+  },
+  {
+    "id": "schluckwerder",
+    "name": "Schluckwerder",
+    "catalogPages": [
+      55,
+      61
+    ],
+    "checkedSource": "https://www.valeofoods.de/de/produkte/schluckwerder",
+    "showInShowcase": false,
+    "exclusionReason": "Fontes do fabricante/Valeo e distribuidores consultadas; não obtido arquivo independente adequado da marca."
+  },
+  {
+    "id": "alibi",
+    "name": "Alibi Max",
+    "catalogPages": [
+      56
+    ],
+    "showInShowcase": false,
+    "exclusionReason": "Alibi Max identificado nos produtos Colian/Goplana; não substituído pelo logo da fabricante nem por outra marca Alibi."
+  },
+  {
+    "id": "florestal",
+    "name": "Florestal",
+    "catalogPages": [
+      51,
+      52,
+      56,
+      69,
+      70,
+      92
+    ],
+    "logo": "/images/partners/florestal.png",
+    "logoSource": "https://www.florestal.com.br/wp-content/uploads/2025/01/LogoFlorestal2025.png",
+    "width": 220,
+    "height": 70,
+    "sha256": "e2003d62f2606bc141ac89bc478bf6315c782911aed1c758960b95d382fabc7d",
+    "shape": "regular",
+    "showInShowcase": true
+  },
+  {
+    "id": "toblerone",
+    "name": "Toblerone",
+    "catalogPages": [
+      57,
+      58
+    ],
+    "logo": "/images/partners/toblerone.svg",
+    "logoSource": "https://images.ctfassets.net/fqji69vdivd1/121BT3RuqVSczqN5XnvtKu/f4fd741eb2dbd543748cceb8f6c3a6a3/toblerone.svg?q=80",
+    "width": 264.0,
+    "height": 40.0,
+    "sha256": "3acfa670f9b81679261ccfc0f1f897760536f70493184fd8a2983bc6d0b58e4f",
+    "shape": "wide",
+    "showInShowcase": true
+  },
+  {
+    "id": "zentis",
+    "name": "Zentis",
+    "catalogPages": [
+      60
+    ],
+    "logo": "/images/partners/zentis.svg",
+    "logoSource": "https://www.zentis.de/assets/img/zentis_logo.svg?v=904de6db",
+    "width": 917.0,
+    "height": 409.0,
+    "sha256": "63646b0e9188eaa4d9fa22e5170a99812359585150d9c1367289b9a04f822a7f",
+    "shape": "regular",
+    "showInShowcase": true
+  },
+  {
+    "id": "erasmi",
+    "name": "Erasmi",
+    "catalogPages": [
+      61
+    ],
+    "showInShowcase": false,
+    "exclusionReason": "Fontes da Erasmi/Valeo e distribuidores pesquisadas; não obtido arquivo independente confiável."
+  },
+  {
+    "id": "amos",
+    "name": "Amos",
+    "catalogPages": [
+      63,
+      64,
+      65,
+      66
+    ],
+    "logo": "/images/partners/amos.png",
+    "logoSource": "https://cdn.brandfetch.io/idus7f-ZrI/w/299/h/299/theme/dark/logo.png?c=1bxid64Mup7aczewSAYMX&t=1790077632282",
+    "width": 299,
+    "height": 299,
+    "sha256": "7dedc5e0be678653b698a8b89ef43da364797b829d0f9258350ac0650e5b4859",
+    "shape": "compact",
+    "researchRound": 2,
+    "showInShowcase": true
+  },
+  {
+    "id": "peelerz",
+    "name": "Peelerz",
+    "catalogPages": [
+      63,
+      64,
+      65
+    ],
+    "showInShowcase": false,
+    "exclusionReason": "Linha Amos confirmada; referências obtidas são embalagens ou registros de marca, sem logo independente adequado."
+  },
+  {
+    "id": "kizandy",
+    "name": "Kizandy",
+    "catalogPages": [
+      67
+    ],
+    "logo": "/images/partners/kizandy.png",
+    "logoSource": "https://kizandy.com/wp-content/uploads/2026/01/Brand-Logo.png",
+    "width": 150,
+    "height": 42,
+    "sha256": "a2969c4b9458740779c2356083805cc582a454001099eb1b6eec5e87a92c80d3",
+    "shape": "wide",
+    "showInShowcase": true
+  },
+  {
+    "id": "flopi",
+    "name": "Flopi",
+    "catalogPages": [
+      68
+    ],
+    "showInShowcase": false,
+    "exclusionReason": "Produtos e referências comerciais encontrados; sem arquivo independente com origem e qualidade confirmadas."
+  },
+  {
+    "id": "bubbaloo",
+    "name": "Bubbaloo",
+    "catalogPages": [
+      71
+    ],
+    "showInShowcase": true,
+    "logo": "/images/partners/bubbaloo.svg",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bubbaloo_logo.svg",
+    "width": 309,
+    "height": 205,
+    "shape": "regular",
+    "researchRound": 2,
+    "sha256": "555207991d0347ce740b45196f17a552696443fb72d09b7cbb8db8808c1be435"
+  },
+  {
+    "id": "chiclets",
+    "name": "Chiclets",
+    "catalogPages": [
+      72
+    ],
+    "logo": "/images/partners/chiclets.svg",
+    "logoSource": "https://vectorseek.com/wp-content/uploads/2023/09/Chiclets-Logo-Vector.zip",
+    "width": 500.0,
+    "height": 500.0,
+    "sha256": "18bcdd406a5d5117006e180406cab13468866cbd2fb2af1cea49083be58556c5",
+    "shape": "compact",
+    "researchRound": 2,
+    "surface": "white",
+    "showInShowcase": true
+  },
+  {
+    "id": "trident",
+    "name": "Trident",
+    "catalogPages": [
+      73
+    ],
+    "logo": "/images/partners/trident.png",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Trident_chewgum_logo.png",
+    "width": 513,
+    "height": 344,
+    "sha256": "d4407ee0e745e38b64404f201936dd53a75183e9bb4264a6ae4730f57e847fb8",
+    "shape": "regular",
+    "researchRound": 2,
+    "showInShowcase": true
+  },
+  {
+    "id": "toy-pro",
+    "name": "Toy Pro",
+    "catalogPages": [
+      75
+    ],
+    "showInShowcase": false,
+    "exclusionReason": "Descartados logos de comércio LEGO e empresas homônimas; não correspondem aos doces do catálogo."
+  },
+  {
+    "id": "ovo-toys",
+    "name": "Ovo Toys",
+    "catalogPages": [
+      76,
+      77,
+      78
+    ],
+    "showInShowcase": false,
+    "exclusionReason": "Linha da Royal Toys identificada; apenas embalagens nas fontes consultadas, sem logo independente adequado."
+  },
+  {
+    "id": "kidszone",
+    "name": "Kids Zone",
+    "catalogPages": [
+      79,
+      83,
+      84,
+      85,
+      88,
+      89,
+      90
+    ],
+    "logo": "/images/partners/kidszone.png",
+    "logoSource": "https://kidszoneworld.com.br/wp-content/uploads/2024/06/logo-kids-zone.png",
+    "width": 200,
+    "height": 198,
+    "sha256": "019f667b04c98abdbbf3138df1ff7fc82f2523589bb419b53dc00108cf87a3d2",
+    "shape": "compact",
+    "showInShowcase": true
+  },
+  {
+    "id": "nerds",
+    "name": "Nerds",
+    "catalogPages": [
+      80
+    ],
+    "checkedSource": "https://www.nerdscandy.com/",
+    "logo": "/images/partners/nerds.webp",
+    "logoSource": "https://www.ferrara.com/sites/default/files/styles/large_1024w/public/2024-10/nerds-logo.png.webp?itok=2B0MUYai",
+    "sourceWebsite": "https://www.ferrara.com/brands",
+    "width": 419,
+    "height": 240,
+    "shape": "regular",
+    "sha256": "47e7cff3b70c205041aebd7cae794fa3ee1c68cdc11dd0754e38a1ad43f76cfe",
+    "showInShowcase": true
+  },
+  {
+    "id": "originalgourmet",
+    "name": "Original Gourmet",
+    "catalogPages": [
+      81,
+      82
+    ],
+    "logo": "/images/partners/originalgourmet.png",
+    "logoSource": "https://cdn.brandfetch.io/idqJXKviba/w/300/h/157/theme/dark/logo.png?c=1bxid64Mup7aczewSAYMX&t=1772679724647",
+    "width": 300,
+    "height": 157,
+    "sha256": "2b42b141cc51876433ec77757f672134e961b34554342c33238f756620957535",
+    "shape": "regular",
+    "researchRound": 2,
+    "surface": "white",
+    "showInShowcase": true
+  },
+  {
+    "id": "trolli",
+    "name": "Trolli",
+    "catalogPages": [
+      86
+    ],
+    "logo": "/images/partners/trolli.svg",
+    "logoSource": "https://trolli.de/",
+    "width": 220.0,
+    "height": 132.0,
+    "sha256": "4531ea940667a9bf8597989627034e08ebcedb254d1cb05ad8494f5aad6a30a2",
+    "shape": "regular",
+    "showInShowcase": true
+  },
+  {
+    "id": "royal",
+    "name": "Royal Toys",
+    "catalogPages": [
+      86,
+      87
+    ],
+    "checkedSource": "https://royaltoys.com.br/",
+    "logo": "/images/partners/royal.svg",
+    "logoSource": "https://royaltoys.com.br/wp-content/uploads/2023/05/logo.svg",
+    "sourceWebsite": "https://royaltoys.com.br/",
+    "width": 520.07,
+    "height": 352.11,
+    "shape": "regular",
+    "sha256": "bdce20ef5898ba13dfe6fa2c79e0ee99d0d07c5ff0dc91571dc47f3caeaa5615",
+    "showInShowcase": true
+  },
+  {
+    "id": "warheads",
+    "name": "Warheads",
+    "catalogPages": [
+      88
+    ],
+    "checkedSource": "https://www.warheads.com/",
+    "showInShowcase": false,
+    "exclusionReason": "Fabricante Impact Confections e marca pesquisados; acessos restritos e arquivos secundários sem validação suficiente."
+  },
+  {
+    "id": "aiaiai",
+    "name": "AiAiAi!",
+    "catalogPages": [
+      89
+    ],
+    "showInShowcase": false,
+    "exclusionReason": "Linha Kids Zone identificada; logo de fones AIAIAI descartado por ser de outra empresa."
+  },
+  {
+    "id": "kruger",
+    "name": "Krüger",
+    "catalogPages": [
+      93
+    ],
+    "logo": "/images/partners/kruger.png",
+    "logoSource": "https://krueger.de/Assets/Images/krueger.png",
+    "width": 161,
+    "height": 107,
+    "sha256": "731e2baa10526ba517e748891b012037e513652058fe3ddc073c347fc2f767a1",
+    "shape": "regular",
+    "showInShowcase": true
+  },
+  {
+    "id": "home-made",
+    "name": "Home Made",
+    "catalogPages": [
+      94
+    ],
+    "showInShowcase": false,
+    "exclusionReason": "Nome genérico com muitos homônimos; nenhum logo independente confirmado para a mistura para panquecas do catálogo."
+  },
+  {
+    "id": "stuttgart",
+    "name": "Stuttgart",
+    "catalogPages": [
+      94
+    ],
+    "logo": "/images/partners/stuttgart.png",
+    "logoSource": "https://www.stuttgart.com.br/pub/media/magetop/brand/Stuttgart.png",
+    "width": 194,
+    "height": 194,
+    "sha256": "333d2b2fe9d2f0308ff2554a507e704497788510ba808bc5591da67ffaaec764",
+    "shape": "compact",
+    "researchRound": 2,
+    "surface": "white",
+    "showInShowcase": true
+  },
+  {
+    "id": "barbero",
+    "name": "Barbero",
+    "catalogPages": [
+      95
+    ],
+    "logo": "/images/partners/barbero.png",
+    "logoSource": "https://www.deliziebakery.com/wp-content/uploads/2025/01/barbero-300x256-1-e1737657424965.png",
+    "width": 300,
+    "height": 132,
+    "sha256": "80611707d4856fbd77004936818a69866d3977367c3492de61961dfabee556a8",
+    "shape": "regular",
+    "researchRound": 2,
+    "showInShowcase": true
+  },
+  {
+    "id": "krambals",
+    "name": "Krambals",
+    "catalogPages": [
+      96
+    ],
+    "checkedSource": "https://krambals.com/",
+    "showInShowcase": false,
+    "exclusionReason": "Fabricante/distribuidores e variações pesquisados; não obtido logo independente adequado, somente referências de produtos."
+  },
+  {
+    "id": "maretti",
+    "name": "Maretti",
+    "catalogPages": [
+      97
+    ],
+    "logo": "/images/partners/maretti.png",
+    "logoSource": "https://www.marettibakery.com/images/icons/logo.png",
+    "width": 241,
+    "height": 91,
+    "sha256": "e13a665ff40351f702de3aa4e52e4b66210237dc84dbcf1dcf7a97dacebe38cf",
+    "shape": "regular",
+    "showInShowcase": true
+  },
+  {
+    "id": "crackzel",
+    "name": "Crackzel",
+    "catalogPages": [
+      98
+    ],
+    "logo": "/images/partners/crackzel.png",
+    "logoSource": "https://www.stuttgart.com.br/pub/media/magetop/brand/PRETZELS.png",
+    "width": 194,
+    "height": 194,
+    "sha256": "395a95dbd152028f3d8e4aa25fe82f7f3e7f02df96265cfc360ea3a8dd6dad09",
+    "shape": "compact",
+    "researchRound": 2,
+    "surface": "white",
+    "showInShowcase": true
+  },
+  {
+    "id": "lorenz",
+    "name": "Lorenz",
+    "catalogPages": [
+      99,
+      100
+    ],
+    "logo": "/images/partners/lorenz.svg",
+    "logoSource": "https://lorenz-snacks.com/",
+    "width": 134.0,
+    "height": 60.0,
+    "sha256": "35921fd5cc4d11535311cf136f1a92093de94fe1c4d52fff23e4fae2c93b2c74",
+    "shape": "regular",
+    "showInShowcase": true
+  },
+  {
+    "id": "huober",
+    "name": "Huober",
+    "catalogPages": [
+      100
+    ],
+    "logo": "/images/partners/huober.png",
+    "logoSource": "https://www.stuttgart.com.br/pub/media/magetop/brand/Huober.png",
+    "width": 194,
+    "height": 194,
+    "sha256": "0643d2b2774ad3f910570b7e80631a27d40c11e76be14e3345b078a119b11b7e",
+    "shape": "compact",
+    "researchRound": 2,
+    "surface": "white",
+    "showInShowcase": true
+  },
+  {
+    "id": "bolletje",
+    "name": "Bolletje",
+    "catalogPages": [
+      100
+    ],
+    "logo": "/images/partners/bolletje.png",
+    "logoSource": "https://static.bolletje.nl/Images/Bolletje_Logo22.png",
+    "width": 633,
+    "height": 481,
+    "sha256": "861da6f5231beb69821095184bdf08e5459594f4ee07f17d6ec1dc52ada4147d",
+    "shape": "regular",
+    "showInShowcase": true
+  },
+  {
+    "id": "meulen",
+    "name": "Van der Meulen",
+    "catalogPages": [
+      100
+    ],
+    "logo": "/images/partners/meulen.svg",
+    "logoSource": "https://meulenholland.nl/wp-content/uploads/2024/10/VDM.svg",
+    "width": 251.86,
+    "height": 170.8,
+    "sha256": "d94f87bc4f20a8ed7d30f63bde6edcd53a3477902c2eb4d064cbdc2b7f221eaa",
+    "shape": "regular",
+    "researchRound": 2,
+    "showInShowcase": true
+  },
+  {
+    "id": "lea-perrins",
+    "name": "Lea & Perrins",
+    "catalogPages": [
+      101
+    ],
+    "logo": "/images/partners/lea-perrins.png",
+    "logoSource": "https://cdn.allotta.io/image/upload/f_auto/q_auto/v1715631120/dxp-images/brands/Brands%20Homepage/UK/Master/Lea%20and%20Perrins/Layer_1_xtpnrp.png",
+    "width": 152,
+    "height": 90,
+    "sha256": "9e8aa8c2423fdfccb7fcd73bfaff5b1d741c69a9c09602432476765abb757a3d",
+    "shape": "regular",
+    "researchRound": 2,
+    "showInShowcase": true
+  },
+  {
+    "id": "hengstenberg",
+    "name": "Hengstenberg",
+    "catalogPages": [
+      102
+    ],
+    "logo": "/images/partners/hengstenberg.png",
+    "logoSource": "https://www.hengstenberg.de/images/layout/logo-hengstenberg.png?v=2024",
+    "width": 268,
+    "height": 93,
+    "sha256": "62adee5a66d82c983ce25a1dd5253693833762754e4eb8c7fae5ae24e9f43f7f",
+    "shape": "regular",
+    "showInShowcase": true
+  },
+  {
+    "id": "kuhne",
+    "name": "Kühne",
+    "catalogPages": [
+      102
+    ],
+    "logo": "/images/partners/kuhne.svg",
+    "logoSource": "https://www.kuehne.de/",
+    "width": 237.0,
+    "height": 151.0,
+    "sha256": "db06bca3ef5aab391d8a69a114f02f08aade95d0d6ee703339f930b5240eb7d1",
+    "shape": "regular",
+    "showInShowcase": true
+  },
+  {
+    "id": "prisca",
+    "name": "Prisca",
+    "catalogPages": [
+      103,
+      104
+    ],
+    "logo": "/images/partners/prisca.png",
+    "logoSource": "https://www.casadaprisca.pt/wp-content/uploads/2026/10/casa-da-prisca-casa-da-prisca-logo.png",
+    "width": 162,
+    "height": 100,
+    "sha256": "d9408c895326d58d21a6a5fccef6e93cba571f272e81caecf3fe7bdb6b336831",
+    "shape": "regular",
+    "researchRound": 2,
+    "showInShowcase": true
+  },
+  {
+    "id": "pilsner",
+    "name": "Pilsner Urquell",
+    "catalogPages": [
+      106,
+      107,
+      108,
+      120
+    ],
+    "logo": "/images/partners/pilsner.svg",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/4/41/Pilsner_Urquell_logo.svg",
+    "width": 370.71924,
+    "height": 290.18182,
+    "sha256": "c12350030c7f5085e1459153e3d647e0c09b92adff994788c7f9f33a811a8677",
+    "shape": "compact",
+    "researchRound": 2,
+    "showInShowcase": true
+  },
+  {
+    "id": "konig",
+    "name": "König Pilsener",
+    "catalogPages": [
+      109
+    ],
+    "logo": "/images/partners/konig.jpg",
+    "logoSource": "https://bitburger-group.bynder.com/transform/4a9fdbe4-d69c-425a-96a0-ab44da8f0842/260519_KOE_Kompakt_Logo_4C",
+    "width": 2500,
+    "height": 717,
+    "sha256": "8a8667a8e0dcad54cb6e67cea27513f97e471b22c4e6417f9fd0bd5788121102",
+    "shape": "wide",
+    "showInShowcase": true
+  },
+  {
+    "id": "benediktiner",
+    "name": "Benediktiner",
+    "catalogPages": [
+      109,
+      117
+    ],
+    "logo": "/images/partners/benediktiner.png",
+    "logoSource": "https://www.benediktiner-weissbräu.de/_assets/4a816dd8e421c7ddd046a7d15e4a3a92/images/benediktiner-logo.png?1796035196",
+    "width": 500,
+    "height": 390,
+    "sha256": "d06e5a1d7c198f375ed571d34ce5cb464763f8b5297ef5ff8132339b4f0c7ba9",
+    "shape": "compact",
+    "researchRound": 2,
+    "showInShowcase": true
+  },
+  {
+    "id": "bitburger",
+    "name": "Bitburger",
+    "catalogPages": [
+      109
+    ],
+    "logo": "/images/partners/bitburger.png",
+    "logoSource": "https://www.bitburger.com/_assets/03dcfb396a791193733ef1810099f435/images/logoGold.png?1795684152",
+    "width": 360,
+    "height": 114,
+    "sha256": "f8bad2a7f444d92f9c6bafb219c94bc68aea0dab7ed7a6009648b7692b8d5e9e",
+    "shape": "regular",
+    "showInShowcase": true
+  },
+  {
+    "id": "delirium",
+    "name": "Delirium",
+    "catalogPages": [
+      110,
+      118
+    ],
+    "logo": "/images/partners/delirium.svg",
+    "logoSource": "https://www.delirium.be/themes/custom/delirium/assets/logos/logo_delirium_blue.svg",
+    "width": 271.289,
+    "height": 53.475,
+    "sha256": "13d2f25445b21bb7d00a508e627bd732d3e5837ce59b728b945896df611af18f",
+    "shape": "wide",
+    "showInShowcase": true
+  },
+  {
+    "id": "rochefort",
+    "name": "Rochefort",
+    "catalogPages": [
+      111
+    ],
+    "logo": "/images/partners/rochefort.svg",
+    "logoSource": "https://www.trappistes-rochefort.com/wp-content/uploads/2024/06/logo_trappistes_rochefort_brun.svg",
+    "width": 357.814,
+    "height": 63.082,
+    "sha256": "b98093d4badc1e0c2d6324317be973574fae616dcc11389da238029fb7930317",
+    "shape": "wide",
+    "researchRound": 2,
+    "showInShowcase": true
+  },
+  {
+    "id": "westmalle",
+    "name": "Westmalle",
+    "catalogPages": [
+      111
+    ],
+    "logo": "/images/partners/westmalle.svg",
+    "logoSource": "https://www.trappistwestmalle.be/",
+    "width": 282.53,
+    "height": 92.09,
+    "sha256": "01d6590198323168bc4d4a75191124a0faa65eaad35481dc3f2da909ada2515e",
+    "shape": "regular",
+    "surface": "dark",
+    "showInShowcase": true
+  },
+  {
+    "id": "chimay",
+    "name": "Chimay",
+    "catalogPages": [
+      111
+    ],
+    "logo": "/images/partners/chimay.png",
+    "logoSource": "https://cdn.brandfetch.io/idY_TT11a2/w/143/h/160/theme/dark/logo.png?c=1bxid64Mup7aczewSAYMX&t=1791702059134",
+    "width": 143,
+    "height": 160,
+    "sha256": "42bf829aca79b029479a4ea17aee6b6d44a8bb6e4b3e54f94553c68b7a18444e",
+    "shape": "compact",
+    "researchRound": 2,
+    "surface": "dark",
+    "showInShowcase": true
+  },
+  {
+    "id": "nortena",
+    "name": "Norteña",
+    "catalogPages": [
+      112
+    ],
+    "showInShowcase": false,
+    "exclusionReason": "Marca uruguaia confirmada; não utilizada marca de cerveja homônima de outro país. Sem arquivo independente verificado."
+  },
+  {
+    "id": "patricia",
+    "name": "Patricia",
+    "catalogPages": [
+      112
+    ],
+    "showInShowcase": true,
+    "logo": "/images/partners/patricia.jpg",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Logo_patricia1400x450-c80f88cd.jpg",
+    "width": 1400,
+    "height": 450,
+    "shape": "regular",
+    "researchRound": 2,
+    "sha256": "9207d518e2c3df44d5b93eae24a3fe79046df0dcb89447ca7693ed2015a8de02"
+  },
+  {
+    "id": "zillertal",
+    "name": "Zillertal",
+    "catalogPages": [
+      113
+    ],
+    "logo": "/images/partners/zillertal.png",
+    "logoSource": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Cerveza_Zillertal_logo.png",
+    "width": 400,
+    "height": 400,
+    "sha256": "c6a7cf21815256965a448ffa59126fb3e73a9dc4617647ab5b489a99a7d301cb",
+    "shape": "compact",
+    "researchRound": 2,
+    "surface": "white",
+    "showInShowcase": true
+  },
+  {
+    "id": "brooklyn",
+    "name": "Brooklyn Brewery",
+    "catalogPages": [
+      114
+    ],
+    "logo": "/images/partners/brooklyn.png",
+    "logoSource": "https://brooklynbrewery.com/wp-content/uploads/2025/03/BrooklynBrewery-FullLogo-FullColor.png",
+    "width": 500,
+    "height": 500,
+    "sha256": "ddc473bc8aba9481e5982f9dab5bec009fa6bda0fc027c90c1cf4106a9f2094e",
+    "shape": "compact",
+    "showInShowcase": true
+  },
+  {
+    "id": "maniacs",
+    "name": "Maniacs",
+    "catalogPages": [
+      115,
+      119
+    ],
+    "logo": "/images/partners/maniacs.png",
+    "logoSource": "https://maniacs.com.br/wp-content/uploads/2023/09/Logo-Maniacs-Brewery-Horizontal_Brewery-preto-1024x290.png",
+    "width": 1024,
+    "height": 290,
+    "sha256": "7cdd2e9eadc86f4eccac4de8f5055f4dc24cece4ccb3308ffa4bf937454e2908",
+    "shape": "wide",
+    "sourceWebsite": "https://maniacs.com.br/",
+    "showInShowcase": true
+  },
+  {
+    "id": "dama",
+    "name": "Dama Bier",
+    "catalogPages": [
+      116
+    ],
+    "logo": "/images/partners/dama.png",
+    "logoSource": "https://damabier.com.br/wp-content/uploads/2024/02/logo-dama-1-1-300x135.png",
+    "width": 300,
+    "height": 135,
+    "sha256": "cbfaabeef08ca1cfc1f5c52072b79324ece56bd804c8e46f3b75db97600d6195",
+    "shape": "regular",
+    "researchRound": 2,
+    "showInShowcase": true
+  },
+  {
+    "id": "schneider",
+    "name": "Schneider Weisse",
+    "catalogPages": [
+      120
+    ],
+    "checkedSource": "https://schneider-weisse.de/",
+    "logo": "/images/partners/schneider.svg",
+    "logoSource": "https://schneider-weisse.de/themes/schneiderweisse/logo.svg",
+    "width": 534.0,
+    "height": 73.0,
+    "shape": "wide",
+    "sha256": "05b1e7d67d2455f17cefb3ae87a24d9aee3ca45a1c8c39d8cda8654280c3ba4b",
+    "showInShowcase": true
+  },
+  {
+    "id": "suvalan",
+    "name": "Suvalan",
+    "catalogPages": [
+      122,
+      123,
+      124
+    ],
+    "checkedSource": "https://www.suvalan.com.br/",
+    "showInShowcase": false,
+    "exclusionReason": "Site e catálogo de representante consultados; PDF obtido contém imagens de produtos, sem logo independente adequado."
+  },
+  {
+    "id": "hey-sun",
+    "name": "Hey Sun",
+    "catalogPages": [
+      125
+    ],
+    "logo": "/images/partners/hey-sun.png",
+    "logoSource": "https://heysun.com.br/logos/Logo_creme.png",
+    "width": 3000,
+    "height": 3171,
+    "sha256": "c2cdb23714b63373bb2f39689b43a94664668d70e8038bb6ba11409eccbc7cd6",
+    "shape": "compact",
+    "surface": "dark",
+    "sourceWebsite": "https://heysun.com.br/",
+    "showInShowcase": true
+  },
+  {
+    "id": "mimu",
+    "name": "Mimu",
+    "catalogPages": [
+      126
+    ],
+    "checkedSource": "https://bebamimu.com.br/",
+    "logo": "/images/partners/mimu.png",
+    "logoSource": "https://bebamimu.com.br/wp-content/uploads/2026/02/Objeto-Inteligente-de-Vetor-1.png",
+    "sourceWebsite": "https://bebamimu.com.br/",
+    "width": 324,
+    "height": 88,
+    "shape": "wide",
+    "sha256": "9793cb4c2671e8c39aab8c058160f7daca63d14b2354bf7ad06684c8c5ae133e",
+    "surface": "dark",
+    "showInShowcase": true
+  },
+  {
+    "id": "guarana-jesus",
+    "name": "Guaraná Jesus",
+    "catalogPages": [
+      127
+    ],
+    "showInShowcase": false,
+    "exclusionReason": "A imagem disponibilizada como logo em distribuidor era fotografia da garrafa; descartada. Sem arquivo independente verificado."
+  },
+  {
+    "id": "saogeraldo",
+    "name": "São Geraldo",
+    "catalogPages": [
+      128
+    ],
+    "logo": "/images/partners/saogeraldo.png",
+    "logoSource": "https://cajuinasaogeraldo.com.br/assets/logo-BYFfUVHk.png",
+    "width": 3000,
+    "height": 1803,
+    "sha256": "39a71b05554f5d66e3ce3ad21859ed1f0e184e8839156a5eb5ecf3a70a27540f",
+    "shape": "regular",
+    "showInShowcase": true
+  },
+  {
+    "id": "bardos",
+    "name": "Bárdos Mátrai",
+    "catalogPages": [
+      130
+    ],
+    "logo": "/images/partners/bardos.png",
+    "logoSource": "https://bardosbor.hu/wp-content/uploads/2023/06/logo.png",
+    "width": 397,
+    "height": 138,
+    "sha256": "061f84c56ec16336ba1be0a5567705c4a9ca4369e781ed64d19c0dad8259dc7e",
+    "shape": "regular",
+    "showInShowcase": true
+  }
+]

@@ -13,7 +13,7 @@ export default function Hero() {
       <Container className="grid grid-cols-[minmax(0,1fr)] items-start gap-6 lg:grid-cols-[repeat(2,minmax(0,1fr))] lg:grid-rows-[auto_1fr] lg:gap-x-10 lg:gap-y-0">
         <div className="min-w-0 max-w-[560px] lg:col-start-1 lg:row-start-1">
           <span className="inline-flex min-h-9 items-center rounded-full border border-blue-200 bg-blue-100 px-3.5 py-1 text-sm font-semibold text-blue-700 lg:min-h-10 lg:px-5">
-            Distribuidor Atacadista Premium
+            Distribuidor Atacadista
           </span>
 
           <h1 className="mt-4 text-[clamp(2.125rem,8.7vw,3.25rem)] font-extrabold leading-[1.08] tracking-[-0.045em] text-slate-900 max-lg:text-balance lg:mt-5 lg:text-[54px] lg:tracking-[-2px]">

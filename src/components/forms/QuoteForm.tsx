@@ -1,8 +1,9 @@
-import { useId, useRef, useState, type FormEvent } from "react";
+import { useEffect, useId, useRef, useState, type FormEvent } from "react";
 import { LoaderCircle, Send } from "lucide-react";
 import { quoteFormConfig } from "../../data/site";
 import { submitQuoteRequest } from "../../services/quoteRequests";
 import Button from "../ui/Button";
+import { inquiryMessage } from "../../utils/coverageInquiry";
 
 const fields = [
   { name: "fullName", label: "Nome completo", type: "text", autoComplete: "name", maxLength: 120 },
@@ -44,7 +45,13 @@ function validateField(name: FieldName, rawValue: string) {
   }
 }
 
-export default function QuoteForm() {
+interface QuoteFormProps {
+  serviceLocation: string;
+  onServiceLocationChange: (location: string) => void;
+  locationRequest: number;
+}
+
+export default function QuoteForm({ serviceLocation, onServiceLocationChange, locationRequest }: QuoteFormProps) {
   const id = useId();
   const [values, setValues] = useState({
     fullName: "", company: "", phone: "", email: "", message: "",
@@ -56,6 +63,19 @@ export default function QuoteForm() {
   const [failureMessage, setFailureMessage] = useState("");
   const sendingRef = useRef(false);
   const statusRef = useRef<HTMLDivElement>(null);
+  const locationRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    if (locationRequest === 0) return;
+    // Run once after the contact anchor, so the selected location and the
+    // beginning of the form are visible even below the mobile contact intro.
+    const frame = window.requestAnimationFrame(() => {
+      if (!sendingRef.current) setStatus("idle");
+      locationRef.current?.focus({ preventScroll: true });
+      locationRef.current?.scrollIntoView({ block: "center", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [locationRequest]);
 
   const hasPrivacyPolicy = Boolean(
     quoteFormConfig.privacyPolicyUrl.trim() &&
@@ -108,7 +128,8 @@ export default function QuoteForm() {
         company: values.company.trim(),
         phone: values.phone.trim(),
         email: values.email.trim(),
-        message: values.message.trim(),
+        serviceLocation: serviceLocation.trim(),
+        message: inquiryMessage(values.message, serviceLocation),
         privacyAcknowledged,
         marketingOptIn,
         privacyPolicyUrl: quoteFormConfig.privacyPolicyUrl,
@@ -136,6 +157,26 @@ export default function QuoteForm() {
 
       <fieldset disabled={isSending} className="grid min-w-0 gap-x-5 gap-y-5 md:grid-cols-2">
         <legend className="sr-only">Dados para a solicitação de orçamento</legend>
+        <div className="md:col-span-2">
+          <label htmlFor={`${id}-serviceLocation`} className="text-sm font-semibold text-slate-900">
+            Cidade/localidade de atendimento <span className="font-normal text-slate-500">(opcional)</span>
+          </label>
+          <input
+            ref={locationRef}
+            id={`${id}-serviceLocation`}
+            name="serviceLocation"
+            type="text"
+            autoComplete="address-level2"
+            maxLength={180}
+            value={serviceLocation}
+            onChange={event => { onServiceLocationChange(event.target.value); setStatus("idle"); }}
+            aria-describedby={`${id}-serviceLocation-hint`}
+            placeholder="Sua cidade e estado"
+            className={`${inputClassName} border-slate-300`}
+          />
+          <p id={`${id}-serviceLocation-hint`} className="mt-2 text-sm leading-6 text-slate-500">A seleção no mapa preenche este campo. Você pode editar a localidade.</p>
+        </div>
+
         {fields.map(({ name, label, type, autoComplete, maxLength }) => (
           <div key={name} className="min-w-0">
             <label htmlFor={`${id}-${name}`} className="text-sm font-semibold text-slate-900">

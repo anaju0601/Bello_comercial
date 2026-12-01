@@ -48,7 +48,7 @@ export default function CatalogPage({ standalone = false }: { standalone?: boole
   return <div className={`bc-app ${standalone ? "is-standalone" : "is-integrated"} ${route.kind === "reader" ? "is-reading" : ""}`}>
     <a href="#bc-main" className="bc-skip" onClick={event => { event.preventDefault(); document.getElementById("bc-main")?.focus(); }}>{t.explore}</a>
     {standalone && <header className="bc-header"><Container>
-      <a className="bc-brand" href="#categories" aria-label={t.titleTop}><img src="/images/bello-logo.png" alt="Bello Comercial" width="64" height="60" /></a>
+      <a className="bc-brand" href="#categories" aria-label={t.titleTop}><img src="/images/bello-logo.png" alt="BELLO Comercial" width="64" height="60" /></a>
       <a href="#categories" className="bc-header-title">{t.catalogue}<span>{text(edition.label, locale)}</span></a>
       <nav aria-label={t.language} className="bc-locales">{(["pt", "en", "es"] as const).map(value => <button type="button" key={value} lang={value} aria-label={{ pt: "Português", en: "English", es: "Español" }[value]} aria-pressed={value === locale} onClick={() => setLocale(value)}>{value.toUpperCase()}</button>)}</nav>
       <a className="bc-header-site" href="/">{t.site}<ArrowUpRight size={14} aria-hidden="true" /></a>
@@ -56,7 +56,7 @@ export default function CatalogPage({ standalone = false }: { standalone?: boole
 
     <main id="bc-main" tabIndex={-1}>
       {route.kind === "home" && <>
-        <Container><div className="bc-breadcrumb"><span>Bello Comercial</span><span>/</span><span>{t.catalogue}</span>{standalone && <i>{t.prototype}</i>}</div>
+        <Container><div className="bc-breadcrumb"><span>BELLO Comercial</span><span>/</span><span>{t.catalogue}</span>{standalone && <i>{t.prototype}</i>}</div>
           <section className="bc-hero" aria-labelledby="bc-hero-title">
             <div className="bc-hero-copy"><span className="bc-eyebrow"><span />{t.titleTop} · {text(edition.label, locale)}</span><h1 id="bc-hero-title" data-route-title tabIndex={-1}>{t.title}<br /><em>{t.titleEnd}</em></h1><p>{t.heroText}</p>
               <div className="bc-hero-actions"><a className="bc-primary" href="#categories" onClick={event => { event.preventDefault(); document.getElementById("bc-categories")?.scrollIntoView({ block: "start", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); document.getElementById("bc-search")?.focus({ preventScroll: true }); }}>{t.explore}<ArrowDown size={16} aria-hidden="true" /></a><a className="bc-text-link" href={readerLink("all", 1)}>{t.fullCatalogue}<ArrowUpRight size={15} aria-hidden="true" /></a></div>
@@ -84,7 +84,7 @@ export default function CatalogPage({ standalone = false }: { standalone?: boole
       {route.kind === "missing" && <Container><div className="bc-empty"><h1 data-route-title tabIndex={-1}>{t.notFound}</h1><a href="#categories">{t.home}</a></div></Container>}
     </main>
 
-    {standalone && route.kind !== "reader" && <footer className="bc-footer"><Container><span>Bello Comercial <i />{t.titleTop}</span><span>{t.footerText}</span><a href="/">{t.site}<ArrowUpRight size={12} aria-hidden="true" /></a></Container></footer>}
+    {standalone && route.kind !== "reader" && <footer className="bc-footer"><Container><span>BELLO Comercial <i />{t.titleTop}</span><span>{t.footerText}</span><a href="/">{t.site}<ArrowUpRight size={12} aria-hidden="true" /></a></Container></footer>}
     {quoteCategory && <QuoteContext category={quoteCategory} locale={locale} t={t} close={() => setQuoteCategory(null)} preview={standalone} />}
   </div>;
 }

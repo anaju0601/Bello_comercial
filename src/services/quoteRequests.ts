@@ -5,6 +5,7 @@ export interface QuoteRequest {
   company: string;
   phone: string;
   email: string;
+  serviceLocation: string;
   message: string;
   privacyAcknowledged: boolean;
   marketingOptIn: boolean;

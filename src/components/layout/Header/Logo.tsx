@@ -10,7 +10,7 @@ export default function Logo({ className = "" }: LogoProps) {
       <img
         data-brand-logo
         src="/images/bello-logo.png"
-        alt="Bello Comercial"
+        alt="BELLO Comercial"
         width={1064}
         height={992}
         fetchPriority="high"

@@ -1,8 +1,11 @@
 .partners-marquee {
-  --partners-gap: 0.625rem;
+  --partners-gap: 1rem;
+  --partners-tile-width: 8.5rem;
+  --partners-padding: 1rem;
+  --partners-logo-height: 4rem;
+  --partners-compact-height: 5rem;
+  --partners-step-duration: 3.8s;
   --partners-fade: clamp(0.75rem, 3vw, 2.5rem);
-
-  container-type: inline-size;
   overflow: hidden;
   mask-image: linear-gradient(
     to right,
@@ -13,37 +16,96 @@
   );
 }
 
-@media (width >= 40rem) {
-  .partners-marquee {
-    --partners-gap: 1rem;
-  }
-}
-
-@media (width >= 64rem) {
-  .partners-marquee {
-    --partners-gap: 1.5rem;
-  }
-}
-
 .partners-marquee__track {
   display: flex;
   width: max-content;
-  animation: partners-scroll var(--partners-duration) linear infinite;
+  animation: partners-scroll calc(var(--partners-count) * var(--partners-step-duration)) linear infinite;
 }
 
 .partners-marquee__sequence {
   display: flex;
   flex: none;
-  min-width: 100cqw;
-  padding-inline-end: var(--partners-gap);
+  gap: var(--partners-gap);
+  margin: 0;
+  /* Include the same gap at the seam as between every pair of cards. */
+  padding: 0 var(--partners-gap) 0 0;
+  list-style: none;
 }
 
-.partners-marquee__sequence > li {
-  flex: 1 0 clamp(8.5rem, 17vw, 11rem);
+.partners-marquee__tile {
+  display: flex;
+  flex: 0 0 var(--partners-tile-width);
+  width: var(--partners-tile-width);
+  aspect-ratio: 1;
+  align-items: center;
+  justify-content: center;
+  padding: var(--partners-padding);
+  border: 1px solid var(--color-slate-200);
+  border-radius: 0.75rem;
+  background: var(--color-slate-50);
+}
+
+.partners-marquee__logo {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: var(--partners-logo-height);
+  object-fit: contain;
+}
+
+.partners-marquee__tile--compact .partners-marquee__logo {
+  max-height: var(--partners-compact-height);
+  max-width: var(--partners-compact-height);
+}
+
+.partners-marquee__tile--wide {
+  padding-inline: calc(var(--partners-padding) * 0.75);
+}
+
+.partners-marquee__tile--dark {
+  background: var(--color-slate-800);
+  border-color: var(--color-slate-800);
+}
+
+.partners-marquee__tile--white {
+  background: var(--color-white);
+}
+
+@media (width >= 40rem) {
+  .partners-marquee__tile {
+    border-radius: 1.375rem;
+  }
+
+  .partners-marquee {
+    --partners-gap: 1.5rem;
+    --partners-tile-width: 10rem;
+    --partners-padding: 1.25rem;
+    --partners-logo-height: 4.75rem;
+    --partners-compact-height: 6rem;
+    --partners-step-duration: 4.25s;
+  }
+}
+
+@media (width >= 64rem) {
+  .partners-marquee {
+    --partners-gap: 2rem;
+    --partners-tile-width: 13rem;
+    --partners-padding: 1.5rem;
+    --partners-logo-height: 5.5rem;
+    --partners-compact-height: 7rem;
+    --partners-step-duration: 5s;
+  }
 }
 
 @keyframes partners-scroll {
-  to {
-    transform: translateX(-50%);
+  to { transform: translateX(-50%); }
+}
+
+@media (width < 22.5rem) {
+  .partners-marquee {
+    --partners-tile-width: 8rem;
+    --partners-gap: .75rem;
+    --partners-step-duration: 3.5s;
   }
 }

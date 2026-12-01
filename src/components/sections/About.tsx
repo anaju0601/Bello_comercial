@@ -67,7 +67,7 @@ export default function About() {
             <div className="aspect-[4/3] overflow-hidden rounded-[20px] shadow-md sm:aspect-[16/9] lg:aspect-auto lg:h-[450px] lg:rounded-[28px] lg:shadow-xl">
               <img
                 src={aboutImage}
-                alt="Centro de distribuição da Bello Comercial"
+                alt="Centro de distribuição da BELLO Comercial"
                 width={678}
                 height={452}
                 loading="lazy"
@@ -99,7 +99,7 @@ export default function About() {
 
             <p className="mt-4 max-w-prose text-base leading-relaxed text-slate-600 lg:mt-6 lg:text-[17px] lg:leading-8">
               Fundada com o propósito de revolucionar o mercado atacadista,
-              a Bello Comercial consolidou-se como uma das principais
+              a BELLO Comercial consolidou-se como uma das principais
               distribuidoras da região, oferecendo soluções completas para
               lojistas e revendedores.
             </p>

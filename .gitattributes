@@ -1,0 +1,3 @@
+# Preserve document offsets and original brand asset bytes on every platform.
+*.pdf binary
+public/images/partners/* binary

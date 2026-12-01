@@ -72,7 +72,7 @@ export default function Process() {
             Processo Comercial
           </h2>
           <p className="mt-4 text-base leading-relaxed text-balance text-slate-600 md:mt-5 md:leading-8">
-            Conheça as etapas para iniciar sua parceria com a Bello Comercial.
+            Conheça as etapas para iniciar sua parceria com a BELLO Comercial.
           </p>
         </div>
 
