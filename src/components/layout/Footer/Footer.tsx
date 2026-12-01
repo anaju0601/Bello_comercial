@@ -10,7 +10,6 @@ const companyLinks = [
   { label: "Nossa estrutura", href: "#estrutura" },
   { label: "Processo comercial", href: "#processo" },
   { label: "Marcas e parceiros", href: "#marcas" },
-  { label: "Rever vinheta", href: "/?vinheta=rever" },
 ];
 
 const productLinks = [{ label: "Categorias de produtos", href: "#produtos" }];

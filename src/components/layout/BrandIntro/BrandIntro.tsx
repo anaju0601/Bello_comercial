@@ -14,20 +14,8 @@ export default function BrandIntro() {
     const overlay = overlayRef.current;
     const mark = markRef.current;
     const target = document.querySelector<HTMLImageElement>("[data-brand-logo]");
-    const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const params = new URLSearchParams(location.search);
-    const replay = params.get("vinheta") === "rever";
-    const isReview = import.meta.env.DEV &&
-      ["normal", "slow"].includes(params.get("intro-review") ?? "");
-    if (isReview && !preference.matches && !location.hash && !root.dataset.brandIntro) {
-      root.dataset.brandIntro = "pending";
-    }
     const introState = root.dataset.brandIntro;
     if (introState !== "pending" && introState !== "deferred") return;
-    if ((!replay && preference.matches) || location.hash) {
-      delete root.dataset.brandIntro;
-      return;
-    }
 
     const animations: Animation[] = [];
     let disposed = false;
@@ -41,19 +29,10 @@ export default function BrandIntro() {
       animations.forEach((animation) => animation.cancel());
     }
 
-    function finish() {
-      clearIntro();
-      try { sessionStorage.setItem("bello-intro-seen", "1"); } catch { /* Storage is optional. */ }
-    }
-
-    const events = ["pointerdown", "keydown", "wheel", "touchstart"] as const;
-    events.forEach((event) => window.addEventListener(event, finish, { capture: true, passive: true }));
-    const onScroll = () => { if (window.scrollY !== 0) finish(); };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    const onResize = () => { if (started) finish(); };
-    window.addEventListener("resize", onResize);
-    const onPreference = () => { if (!replay && preference.matches) finish(); };
-    preference.addEventListener("change", onPreference);
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape" && started) clearIntro();
+    };
+    window.addEventListener("keydown", onKeyDown);
 
     async function start() {
       if (!overlay || !mark || !target) {
@@ -64,7 +43,7 @@ export default function BrandIntro() {
         await target.decode();
         if (disposed || completed) return;
         const destination = target.getBoundingClientRect();
-        if (!destination.width || !destination.height || location.hash || window.scrollY > 0) {
+        if (!destination.width || !destination.height) {
           clearIntro();
           return;
         }
@@ -74,7 +53,8 @@ export default function BrandIntro() {
         const origin = mark.getBoundingClientRect();
         const scale = destination.width / origin.width;
         const finalTransform = `translate(${destination.left - origin.left}px, ${destination.top - origin.top}px) scale(${scale})`;
-        const reviewSpeed = import.meta.env.DEV && params.get("intro-review") === "slow" ? 4 : 1;
+        const reviewSpeed = import.meta.env.DEV &&
+          new URLSearchParams(location.search).get("intro-review") === "slow" ? 4 : 1;
         function animate(element: Element, frames: Keyframe[], options: KeyframeAnimationOptions) {
           const animation = element.animate(frames, { fill: "both", ...options });
           animation.playbackRate = 1 / reviewSpeed;
@@ -103,7 +83,7 @@ export default function BrandIntro() {
           { transform: finalTransform },
         ], { delay: 2700, duration: 1000, easing: "cubic-bezier(.65,0,.25,1)" });
         await flight.finished;
-        if (!disposed) finish();
+        if (!disposed) clearIntro();
       } catch {
         if (!disposed) clearIntro();
       }
@@ -113,10 +93,7 @@ export default function BrandIntro() {
     return () => {
       disposed = true;
       if (started) clearIntro();
-      events.forEach((event) => window.removeEventListener(event, finish, true));
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onResize);
-      preference.removeEventListener("change", onPreference);
+      window.removeEventListener("keydown", onKeyDown);
     };
   }, []);
 
