@@ -4,7 +4,6 @@ interface Partner {
 }
 
 export const partners: Partner[] = [];
-export const showPartners = import.meta.env.DEV || partners.length > 0;
 
 export const contactLink = { label: "Contato", href: "#contato" };
 
@@ -45,7 +44,6 @@ export const navigation: Array<{ label: string; href: string; available?: boolea
   {
     label: "Marcas",
     href: "#marcas",
-    available: showPartners,
   },
   contactLink,
 ];

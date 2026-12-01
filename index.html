@@ -11,23 +11,25 @@
         background: #ffffff;
         pointer-events: none;
       }
-      html[data-brand-intro] [data-brand-logo] { visibility: hidden; }
+      html:is([data-brand-intro="pending"], [data-brand-intro="active"]) [data-brand-logo] {
+        visibility: hidden;
+      }
     </style>
     <script>
-      try {
-        const review = "%MODE%" === "development" &&
-          ["normal", "slow"].includes(new URLSearchParams(location.search).get("intro-review"));
-        if ((review || !sessionStorage.getItem("bello-intro-seen")) &&
-            !matchMedia("(prefers-reduced-motion: reduce)").matches &&
-            !location.hash) {
-          document.documentElement.dataset.brandIntro = "pending";
-          window.setTimeout(() => {
-            if (document.documentElement.dataset.brandIntro === "pending") {
-              delete document.documentElement.dataset.brandIntro;
-            }
-          }, 600);
-        }
-      } catch {}
+      const review = "%MODE%" === "development" &&
+        ["normal", "slow"].includes(new URLSearchParams(location.search).get("intro-review"));
+      let introSeen = false;
+      try { introSeen = Boolean(sessionStorage.getItem("bello-intro-seen")); } catch {}
+      if ((review || !introSeen) &&
+          !matchMedia("(prefers-reduced-motion: reduce)").matches &&
+          !location.hash) {
+        const introState = document.documentElement.dataset;
+        introState.brandIntro = "pending";
+        window.setTimeout(() => {
+          // Release the loading cover without canceling a late mount or image decode.
+          if (introState.brandIntro === "pending") introState.brandIntro = "deferred";
+        }, 600);
+      }
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

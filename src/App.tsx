@@ -10,7 +10,6 @@ import Structure from "./components/sections/Structure";
 import Process from "./components/sections/Process";
 import Partners from "./components/sections/Partners";
 import Contact from "./components/sections/Contact";
-import { showPartners } from "./data/site";
 import "./styles/animations.css";
 import { isCatalogPath } from "./utils/siteNavigation";
 
@@ -32,7 +31,7 @@ export default function App() {
         <About />
         <Structure />
         <Process />
-        {showPartners && <Partners />}
+        <Partners />
         <Contact />
       </main>}
       <Footer />

@@ -1,0 +1,192 @@
+.products-section {
+  padding-block: clamp(3.75rem, 7vw, 6.5rem);
+  background: #f6f9ff;
+}
+
+.products-section__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.8fr);
+  align-items: center;
+  gap: clamp(1.25rem, 3vw, 3rem);
+}
+
+.products-section__copy {
+  max-width: 31rem;
+}
+
+.products-section__eyebrow {
+  margin-bottom: 1.25rem;
+  color: var(--color-primary);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.products-section__title {
+  color: var(--color-slate-900);
+  font-size: clamp(2.75rem, 4.15vw, 4.25rem);
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  line-height: 1.02;
+}
+
+.products-section__title span {
+  display: block;
+  color: var(--color-primary);
+}
+
+.products-section__description {
+  max-width: 35ch;
+  margin-block: 1.5rem 1.75rem;
+  color: var(--color-slate-600);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+
+.products-section__cta {
+  gap: 0.75rem;
+  min-height: 3rem;
+  text-align: center;
+}
+
+.products-section__cta:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+.products-section__cta svg {
+  flex: none;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .products-section__cta svg {
+    transition: transform var(--transition);
+  }
+
+  .products-section__cta:hover svg {
+    transform: translateX(0.2rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .products-section__cta {
+    transition: none;
+  }
+}
+
+.products-showcase {
+  position: relative;
+  min-width: 0;
+}
+
+.products-showcase__art {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.products-showcase__wash {
+  fill: #e4effb;
+}
+
+.products-showcase__divider {
+  fill: none;
+  stroke: #e4effb;
+  stroke-linecap: round;
+  stroke-width: 6;
+}
+
+.products-showcase__ribbon-light {
+  fill: #bcdcf7;
+}
+
+.products-showcase__ribbon-blue {
+  fill: var(--color-primary);
+}
+
+.products-showcase__pack {
+  filter: drop-shadow(4px 6px 6px rgb(15 23 42 / 27%));
+}
+
+.products-showcase__label {
+  position: absolute;
+  padding: 0.3125rem 0.625rem;
+  border-radius: 999px;
+  background: var(--color-white);
+  color: var(--color-primary-dark);
+  box-shadow: 0 1px 4px rgb(15 23 42 / 16%);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.products-showcase__label--chocolate {
+  top: 10.5%;
+  left: 15%;
+}
+
+.products-showcase__label--beer {
+  top: 8.5%;
+  right: 9.5%;
+}
+
+.products-showcase__label--biscuits {
+  top: 51%;
+  left: 6%;
+}
+
+.products-showcase__label--specialties {
+  top: 70%;
+  left: 12%;
+}
+
+.products-showcase__label--imports {
+  right: 29.5%;
+  bottom: 13%;
+}
+
+.products-showcase__label--wine {
+  top: 60.5%;
+  right: 5.5%;
+}
+
+@media (max-width: 56rem) {
+  .products-section__layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+
+  .products-showcase {
+    width: 100%;
+    max-width: 43rem;
+    justify-self: center;
+  }
+}
+
+@media (max-width: 36rem) {
+  .products-section__layout {
+    gap: 1.625rem;
+  }
+
+  .products-section__eyebrow {
+    margin-bottom: 0.875rem;
+  }
+
+  .products-section__title {
+    font-size: clamp(2.3rem, 8.4vw, 3.5rem);
+  }
+
+  .products-section__description {
+    margin-block: 1rem 1.25rem;
+    font-size: 1rem;
+  }
+
+  .products-showcase {
+    width: calc(100% + 1.5rem);
+  }
+
+  .products-showcase__labels {
+    display: none;
+  }
+}

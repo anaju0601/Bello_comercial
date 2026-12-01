@@ -8,8 +8,8 @@ import "./Partners.css";
 const tileClassName =
   "flex min-h-24 items-center justify-center rounded-[22px] border bg-slate-50 px-3 py-4 lg:min-h-32";
 
-const isPreview = import.meta.env.DEV && partners.length === 0;
-const logos = isPreview ? Array.from({ length: 10 }, () => null) : partners;
+const hasPlaceholders = partners.length === 0;
+const logos = hasPlaceholders ? Array.from({ length: 10 }, () => null) : partners;
 const repetitions = Math.ceil(5 / Math.max(1, logos.length));
 const sequence = Array.from({ length: repetitions }, () => logos).flat();
 const trackStyle = {
@@ -34,12 +34,12 @@ export default function Partners() {
           </p>
         </div>
 
-        {isPreview && (
-          <p className="sr-only">Prévia com espaços reservados para os logotipos oficiais.</p>
+        {hasPlaceholders && (
+          <p className="sr-only">Espaços reservados para os logotipos oficiais.</p>
         )}
 
         <div className="mx-auto mt-10 max-w-6xl">
-          <div className="partners-marquee" aria-hidden={isPreview || undefined}>
+          <div className="partners-marquee" aria-hidden={hasPlaceholders || undefined}>
             <div className="partners-marquee__track" data-paused={isPaused} style={trackStyle}>
               {[false, true].map((isCopy) => (
                 <ul

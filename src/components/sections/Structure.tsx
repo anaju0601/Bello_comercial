@@ -36,74 +36,32 @@ const structureItems = [
 
 export default function Structure() {
   return (
-    <section id="estrutura" className="bg-[#005CAA] py-10">
-      <Container>
-
-        {/* Cabeçalho */}
-
-        <div className="mx-auto max-w-3xl text-center">
-
-          <span className="text-sm font-bold uppercase tracking-widest text-blue-200">
+    <section id="estrutura" aria-labelledby="structure-title" className="bg-(--color-primary) py-16 lg:py-24">
+      <Container className="grid items-center gap-10 lg:grid-cols-[0.94fr_1.06fr] lg:gap-16">
+        <div>
+          <p className="text-sm font-bold uppercase tracking-[0.12em] text-blue-100 after:mt-4 after:block after:h-0.5 after:w-11 after:bg-blue-200">
             NOSSA ESTRUTURA
-          </span>
-
-          <h2 className="mt-3 text-[40px] font-bold leading-[1.05] text-white">
-            Estrutura que garante
-            <br />
-            eficiência em cada entrega
+          </p>
+          <h2 id="structure-title" className="mt-5 max-w-[17ch] text-[clamp(2.25rem,4.2vw,3.6rem)] leading-[1.06] font-bold tracking-[-0.045em] text-balance text-white">
+            Estrutura que garante eficiência em cada entrega
           </h2>
-
-          <p className="mt-5 text-[16px] leading-8 text-blue-100">
+          <p className="mt-5 max-w-[43ch] text-base leading-relaxed text-blue-50 lg:mt-6 lg:text-lg">
             Investimos continuamente em tecnologia, logística e gestão para
             oferecer um atendimento ágil, seguro e eficiente aos nossos clientes.
           </p>
-
         </div>
 
-        {/* Cards */}
-
-        <div className="mx-auto mt-8 grid max-w-5xl gap-5 md:grid-cols-2">
-
-          {structureItems.map((item) => {
-            const Icon = item.icon;
-
-            return (
-              <article
-                key={item.title}
-                className="
-                  group
-                  rounded-[22px]
-                  border
-                  border-white/10
-                  bg-white/5
-                  p-5
-                  backdrop-blur-sm
-                  transition-all
-                  duration-300
-                  hover:-translate-y-1
-                  hover:border-blue-300/40
-                  hover:bg-white/10
-                "
-              >
-
-                <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-white/10 text-blue-300 transition-transform duration-300 group-hover:scale-110">
-                  <Icon size={20} />
-                </div>
-
-                <h3 className="text-[20px] font-semibold text-white">
-                  {item.title}
-                </h3>
-
-                <p className="mt-2 text-[14px] leading-6 text-blue-100">
-                  {item.description}
-                </p>
-
-              </article>
-            );
-          })}
-
-        </div>
-
+        <ul role="list" className="border-y border-white/30">
+          {structureItems.map(({ icon: Icon, title, description }) => (
+            <li key={title} className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-3 border-b border-white/30 py-4 last:border-b-0 sm:grid-cols-[2.5rem_minmax(0,1fr)] sm:gap-4 sm:py-5">
+              <Icon size={26} strokeWidth={1.65} aria-hidden="true" className="mt-0.5 text-blue-100" />
+              <div>
+                <h3 className="text-lg font-semibold tracking-tight text-white">{title}</h3>
+                <p className="mt-1 text-base leading-relaxed text-blue-50">{description}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
       </Container>
     </section>
   );

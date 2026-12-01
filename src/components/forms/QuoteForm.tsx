@@ -16,7 +16,7 @@ type Errors = Partial<Record<FieldName | "privacyAcknowledged", string>>;
 type SubmissionStatus = "idle" | "sending" | "success" | "error" | "unavailable";
 
 const inputClassName =
-  "mt-2 block w-full rounded-xl border bg-white px-4 py-3 text-base text-slate-900 outline-none transition-colors focus-visible:border-(--color-primary) focus-visible:ring-2 focus-visible:ring-blue-100 disabled:bg-slate-50";
+  "mt-2 block w-full rounded-[0.625rem] border bg-slate-50/50 px-3.5 py-3 text-base text-slate-900 outline-none transition-colors focus-visible:border-(--color-primary) focus-visible:bg-white focus-visible:ring-2 focus-visible:ring-blue-100 disabled:bg-slate-100 motion-reduce:transition-none";
 const checkboxClassName =
   "mt-1 size-4 shrink-0 accent-(--color-primary) focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-(--color-primary)";
 
@@ -130,11 +130,11 @@ export default function QuoteForm() {
       aria-describedby={!canSend ? `${id}-availability` : undefined}
       noValidate
       onSubmit={handleSubmit}
-      className="mx-auto mt-8 max-w-4xl rounded-[22px] border border-slate-200 bg-white p-5 shadow-sm sm:p-8 lg:p-10"
+      className="min-w-0 bg-white p-6 sm:p-9 xl:p-12"
     >
-      <p className="mb-6 text-sm text-slate-600">Os campos marcados com * são obrigatórios.</p>
+      <p className="mb-6 text-sm leading-6 text-slate-600">Os campos marcados com * são obrigatórios.</p>
 
-      <fieldset disabled={isSending} className="grid min-w-0 gap-5 md:grid-cols-2">
+      <fieldset disabled={isSending} className="grid min-w-0 gap-x-5 gap-y-5 md:grid-cols-2">
         <legend className="sr-only">Dados para a solicitação de orçamento</legend>
         {fields.map(({ name, label, type, autoComplete, maxLength }) => (
           <div key={name} className="min-w-0">
@@ -180,7 +180,7 @@ export default function QuoteForm() {
           />
         </div>
 
-        <div className="space-y-4 text-sm leading-6 text-slate-600 md:col-span-2">
+        <div className="space-y-3 border-t border-slate-200 pt-4 text-sm leading-6 text-slate-600 md:col-span-2">
           <div>
             <div className="flex items-start gap-3">
               <input
@@ -214,7 +214,7 @@ export default function QuoteForm() {
               </div>
             </div>
             {!hasPrivacyPolicy && (
-              <p id={`${id}-privacy-pending`} className="mt-2 text-sm text-slate-500">
+              <p id={`${id}-privacy-pending`} className="mt-1 pl-7 text-sm text-slate-600">
                 A Política de Privacidade estará disponível aqui antes da ativação do envio.
               </p>
             )}
@@ -243,14 +243,14 @@ export default function QuoteForm() {
         </div>
 
         {!canSend && (
-          <p id={`${id}-availability`} className="rounded-xl bg-slate-50 p-4 text-sm leading-6 text-slate-600 md:col-span-2">
+          <p id={`${id}-availability`} className="rounded-[0.625rem] border border-blue-100 bg-blue-50/70 px-4 py-3 text-sm leading-6 text-slate-700 md:col-span-2">
             O envio de solicitações ainda não está disponível. Você pode preencher e validar os campos.
           </p>
         )}
         <Button
           type="submit"
           disabled={isSending || status === "success"}
-          className="min-h-12 w-full gap-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-(--color-primary) disabled:cursor-not-allowed disabled:opacity-60 md:col-span-2"
+          className="min-h-12 w-full gap-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-(--color-primary) disabled:cursor-not-allowed disabled:opacity-60 sm:w-fit sm:min-w-52 md:col-span-2"
         >
           {isSending ? <LoaderCircle size={18} className="animate-spin motion-reduce:animate-none" aria-hidden="true" /> : <Send size={18} aria-hidden="true" />}
           {isSending ? "Enviando solicitação…" : "Enviar solicitação"}
@@ -261,7 +261,7 @@ export default function QuoteForm() {
         ref={statusRef}
         tabIndex={-1}
         role={status === "error" || status === "unavailable" ? "alert" : "status"}
-        className="mt-4 rounded-sm text-sm leading-6 text-slate-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-(--color-primary)"
+        className="mt-4 rounded-sm text-sm leading-6 text-slate-700 empty:mt-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-(--color-primary)"
       >
         {status === "success" && "Solicitação recebida. A equipe comercial poderá entrar em contato pelos dados informados."}
         {status === "error" && failureMessage}

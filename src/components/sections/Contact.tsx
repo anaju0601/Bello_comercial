@@ -2,6 +2,7 @@ import { Mail, MessageCircle, Phone } from "lucide-react";
 import { contactChannels, contactLink } from "../../data/site";
 import Container from "../ui/Container";
 import QuoteForm from "../forms/QuoteForm";
+import "./Contact.css";
 
 const channels = [
   { label: "Telefone", icon: Phone },
@@ -16,69 +17,64 @@ const channels = [
   }))
   .filter(({ details }) => details || import.meta.env.DEV);
 
-const cardClassName =
-  "flex h-full items-start gap-3 rounded-2xl border bg-white p-4";
+const channelClassName = "flex min-h-12 items-center gap-x-3 py-2.5";
 
 export default function Contact() {
   return (
     <section
       id={contactLink.href.slice(1)}
       aria-labelledby="contact-title"
-      className="bg-[#F6F9FF] py-14 lg:py-20"
+      className="bg-[#F6F9FF] py-16 lg:py-24"
     >
       <Container>
-        <div className="mx-auto max-w-3xl text-center">
-          <h2 id="contact-title" className="text-3xl font-bold leading-tight text-slate-900 sm:text-4xl">
-            Vamos conversar sobre seu negócio
-          </h2>
-          <p className="mt-4 text-base leading-7 text-slate-600">
-            Conte-nos o que sua empresa precisa para solicitar um orçamento.
-          </p>
-        </div>
+        <div className="contact-panel">
+          <div className="contact-panel__intro">
+            <h2 id="contact-title" className="contact-panel__title">
+              Vamos conversar sobre <span>seu negócio</span>
+            </h2>
+            <p className="mt-4 max-w-[32ch] text-base leading-relaxed text-slate-700 lg:text-lg">
+              Conte-nos o que sua empresa precisa para solicitar um orçamento.
+            </p>
 
-        <QuoteForm />
+            {channels.length > 0 && (
+              <div className="mt-8 max-w-sm lg:mt-10">
+                <h3 className="mb-3 text-base font-semibold text-slate-900 before:mb-4 before:block before:h-0.5 before:w-9 before:bg-(--color-primary)">
+                  Prefere falar diretamente?
+                </h3>
+                <ul role="list" className="divide-y divide-slate-300/70 border-y border-slate-300/70">
+                  {channels.map(({ label, icon: Icon, details }) => {
+                    const content = (
+                      <>
+                        <Icon size={20} strokeWidth={1.75} aria-hidden="true" className="shrink-0 text-(--color-primary)" />
+                        <span className="min-w-0 font-semibold text-slate-900">{label}</span>
+                        <span className="ml-auto min-w-0 text-right text-sm wrap-anywhere text-slate-600">
+                          {details?.value ?? "Prévia sem dados"}
+                        </span>
+                      </>
+                    );
 
-        {channels.length > 0 && (
-          <div className="mx-auto mt-12 max-w-4xl">
-            <h3 className="text-center text-xl font-semibold text-slate-900">
-              Prefere falar diretamente?
-            </h3>
-            <ul role="list" className="mt-5 grid gap-4 md:grid-cols-3">
-              {channels.map(({ label, icon: Icon, details }) => {
-                const content = (
-                  <>
-                    <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-(--color-primary)">
-                      <Icon size={18} aria-hidden="true" />
-                    </span>
-                    <span className="min-w-0">
-                      <span className="block font-semibold text-slate-900">{label}</span>
-                      <span className="mt-1 block text-sm wrap-anywhere text-slate-600">
-                        {details?.value ?? "Prévia sem dados"}
-                      </span>
-                    </span>
-                  </>
-                );
-
-                return (
-                  <li key={label} className="min-w-0">
-                    {details ? (
-                      <a
-                        href={details.href}
-                        className={`${cardClassName} border-slate-200 hover:border-(--color-primary) hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-(--color-primary)`}
-                      >
-                        {content}
-                      </a>
-                    ) : (
-                      <div className={`${cardClassName} border-dashed border-slate-300`}>
-                        {content}
-                      </div>
-                    )}
-                  </li>
-                );
-              })}
-            </ul>
+                    return (
+                      <li key={label}>
+                        {details ? (
+                          <a
+                            href={details.href}
+                            className={`${channelClassName} rounded-sm hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--color-primary)`}
+                          >
+                            {content}
+                          </a>
+                        ) : (
+                          <span className={channelClassName}>{content}</span>
+                        )}
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            )}
           </div>
-        )}
+
+          <QuoteForm />
+        </div>
       </Container>
     </section>
   );

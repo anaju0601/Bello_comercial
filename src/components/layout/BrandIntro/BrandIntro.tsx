@@ -17,19 +17,30 @@ export default function BrandIntro() {
     const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
     const isReview = import.meta.env.DEV &&
       ["normal", "slow"].includes(new URLSearchParams(location.search).get("intro-review") ?? "");
-    if (isReview && !preference.matches && !location.hash) {
+    if (isReview && !preference.matches && !location.hash && !root.dataset.brandIntro) {
       root.dataset.brandIntro = "pending";
     }
+    const introState = root.dataset.brandIntro;
+    if (introState !== "pending" && introState !== "deferred") return;
+    if (preference.matches || location.hash) {
+      delete root.dataset.brandIntro;
+      return;
+    }
+
     const animations: Animation[] = [];
     let disposed = false;
     let completed = false;
     let started = false;
 
-    function finish() {
+    function clearIntro() {
       completed = true;
       delete root.dataset.brandIntro;
       if (overlay) overlay.hidden = true;
       animations.forEach((animation) => animation.cancel());
+    }
+
+    function finish() {
+      clearIntro();
       try { sessionStorage.setItem("bello-intro-seen", "1"); } catch { /* Storage is optional. */ }
     }
 
@@ -43,15 +54,16 @@ export default function BrandIntro() {
     preference.addEventListener("change", onPreference);
 
     async function start() {
-      if (!overlay || !mark || !target || preference.matches || root.dataset.brandIntro !== "pending") {
+      if (!overlay || !mark || !target) {
+        clearIntro();
         return;
       }
       try {
         await target.decode();
-        if (disposed || completed || (!isReview && root.dataset.brandIntro !== "pending")) return;
+        if (disposed || completed) return;
         const destination = target.getBoundingClientRect();
-        if (!destination.width || !destination.height || window.scrollY > 0) {
-          finish();
+        if (!destination.width || !destination.height || location.hash || window.scrollY > 0) {
+          clearIntro();
           return;
         }
         started = true;
@@ -91,14 +103,14 @@ export default function BrandIntro() {
         await flight.finished;
         if (!disposed) finish();
       } catch {
-        if (!disposed) finish();
+        if (!disposed) clearIntro();
       }
     }
     void start();
 
     return () => {
       disposed = true;
-      animations.forEach((animation) => animation.cancel());
+      if (started) clearIntro();
       events.forEach((event) => window.removeEventListener(event, finish, true));
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onResize);
