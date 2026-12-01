@@ -57,24 +57,27 @@ const values = [
 
 export default function About() {
   return (
-    <section id="sobre" className="bg-white py-10">
+    <section id="sobre" className="bg-white py-12 lg:py-10">
       <Container>
-        <div className="grid items-center gap-10 lg:grid-cols-[0.95fr_1.05fr]">
+        <div className="grid items-center gap-6 lg:grid-cols-[0.95fr_1.05fr] lg:gap-10">
 
           {/* Lado Esquerdo */}
 
-          <div className="relative -mt-15">
-            <div className="h-[450px] overflow-hidden rounded-[28px] shadow-xl">
+          <div className="relative lg:-mt-15">
+            <div className="aspect-[4/3] overflow-hidden rounded-[20px] shadow-md sm:aspect-[16/9] lg:aspect-auto lg:h-[450px] lg:rounded-[28px] lg:shadow-xl">
               <img
                 src={aboutImage}
                 alt="Centro de distribuição da Bello Comercial"
+                width={678}
+                height={452}
+                loading="lazy"
                 className="
                   h-full
                   w-full
                   object-cover
-                  transition-transform
-                  duration-700
-                  hover:scale-105
+                  motion-safe:transition-transform
+                  motion-safe:duration-700
+                  motion-safe:hover:scale-105
                 "
               />
             </div>
@@ -88,20 +91,20 @@ export default function About() {
               SOBRE A BELLO COMERCIAL
             </span>
 
-            <h2 className="mt-2 text-[40px] font-bold leading-[1.05] text-slate-900">
-              Mais de duas décadas
-              <br />
+            <h2 className="mt-2 text-[clamp(2rem,7.4vw,2.5rem)] font-bold leading-[1.08] text-slate-900 max-lg:max-w-[24ch] max-lg:text-balance">
+              Mais de duas décadas{" "}
+              <br className="hidden lg:block" />
               distribuindo excelência
             </h2>
 
-            <p className="mt-6 text-[17px] leading-8 text-slate-600">
+            <p className="mt-4 max-w-prose text-base leading-relaxed text-slate-600 lg:mt-6 lg:text-[17px] lg:leading-8">
               Fundada com o propósito de revolucionar o mercado atacadista,
               a Bello Comercial consolidou-se como uma das principais
               distribuidoras da região, oferecendo soluções completas para
               lojistas e revendedores.
             </p>
 
-            <p className="mt-6 text-[17px] leading-8 text-slate-600">
+            <p className="mt-4 max-w-prose text-base leading-relaxed text-slate-600 lg:mt-6 lg:text-[17px] lg:leading-8">
               Nossa infraestrutura moderna, equipe qualificada e compromisso
               com a excelência nos permitem atender com agilidade e eficiência,
               mantendo sempre o foco na satisfação e crescimento dos nossos parceiros.
@@ -109,7 +112,7 @@ export default function About() {
 
             {/* Cards */}
 
-            <div className="mt-6 grid gap-5 md:grid-cols-2">
+            <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:gap-5">
 
               {values.map((item) => {
                 const Icon = item.icon;
@@ -120,16 +123,20 @@ export default function About() {
                     className={`
                       group
                       relative
+                      grid
+                      grid-cols-[2.25rem_minmax(0,1fr)]
+                      gap-3
                       overflow-hidden
                       rounded-[22px]
                       border
                       border-slate-200
                       bg-[#F6F9FF]
-                      p-5
-                      transition-all
-                      duration-300
-                      ease-out
-                      hover:-translate-y-2
+                      p-4
+                      lg:block
+                      lg:p-5
+                      motion-safe:transition-all
+                      motion-safe:duration-300
+                      motion-safe:hover:-translate-y-2
                       hover:shadow-xl
                       ${item.theme.border}
                     `}
@@ -137,29 +144,30 @@ export default function About() {
 
                     <div
                       className={`
-                        mb-4
                         flex
-                        h-10
-                        w-10
+                        size-9
                         items-center
                         justify-center
                         rounded-xl
-                        transition-all
-                        duration-300
-                        group-hover:scale-110
+                        lg:mb-4
+                        lg:size-10
+                        motion-safe:transition-transform
+                        motion-safe:duration-300
+                        motion-safe:group-hover:scale-110
                         ${item.theme.icon}
                       `}
                     >
-                      <Icon size={20} />
+                      <Icon size={20} aria-hidden="true" />
                     </div>
 
-                    <h3 className="text-[20px] font-bold text-slate-900">
-                      {item.title}
-                    </h3>
-
-                    <p className="mt-2 text-[14px] leading-6 text-slate-600">
-                      {item.description}
-                    </p>
+                    <div>
+                      <h3 className="text-lg leading-tight font-bold text-slate-900 lg:text-[20px]">
+                        {item.title}
+                      </h3>
+                      <p className="mt-1.5 text-base leading-relaxed text-slate-600 lg:mt-2 lg:text-sm lg:leading-6">
+                        {item.description}
+                      </p>
+                    </div>
 
                     <div
                       className={`
@@ -170,9 +178,9 @@ export default function About() {
                         w-full
                         origin-left
                         scale-x-0
-                        transition-transform
-                        duration-300
-                        group-hover:scale-x-100
+                        motion-safe:transition-transform
+                        motion-safe:duration-300
+                        motion-safe:group-hover:scale-x-100
                         ${item.theme.accent}
                       `}
                     />

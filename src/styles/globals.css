@@ -1,7 +1,13 @@
 @import "./theme.css";
 
 :root {
-    --site-header-height: 5rem;
+    --site-header-height: 4.25rem;
+}
+
+@media (min-width: 64rem) {
+    :root {
+        --site-header-height: 5rem;
+    }
 }
 
 html{

@@ -59,131 +59,64 @@ const steps = [
 
 export default function Process() {
   const [activeStep, setActiveStep] = useState(-1);
+  const progress = Math.max(0, activeStep) / (steps.length - 1) * 80;
 
   return (
-    <section id="processo" className="bg-white py-10">
+    <section id="processo" aria-labelledby="process-title" className="bg-white py-12 lg:py-10">
       <Container>
-
-        {/* Cabeçalho */}
-
         <div className="mx-auto max-w-3xl text-center">
-
           <span className="text-sm font-bold uppercase tracking-widest text-[#005CAA]">
             COMO FUNCIONA
           </span>
-
-          <h2 className="mt-3 text-[40px] font-bold leading-[1.05] text-slate-900">
+          <h2 id="process-title" className="mt-3 text-[clamp(2rem,6vw,2.5rem)] leading-tight font-bold text-balance text-slate-900">
             Processo Comercial
           </h2>
-
-          <p className="mt-5 text-[16px] leading-8 text-slate-600">
+          <p className="mt-4 text-base leading-relaxed text-balance text-slate-600 md:mt-5 md:leading-8">
             Conheça as etapas para iniciar sua parceria com a Bello Comercial.
           </p>
-
         </div>
 
-        {/* Timeline */}
-
-        <div className="relative mx-auto mt-12 max-w-6xl">
-
-          {/* Linha cinza */}
-
-          <div className="absolute left-0 right-0 top-7 h-[2px] bg-slate-200" />
-
-          {/* Linha azul */}
-
-            <div
-              className="
-                absolute
-                left-0
-                top-7
-                h-[3px]
-                overflow-hidden
-                rounded-full
-                bg-[#005CAA]
-                transition-all
-                duration-500
-                ease-out
-              "
-            style={{
-              width:
-                activeStep === -1
-                  ? "0%"
-                  : `${(activeStep / (steps.length - 1)) * 100}%`,
-            }}
+        <div className="relative mx-auto mt-8 max-w-6xl md:mt-12">
+          <div aria-hidden="true" className="absolute inset-x-[10%] top-7 hidden h-0.5 bg-slate-200 md:block" />
+          <div
+            aria-hidden="true"
+            className="absolute top-7 left-[10%] hidden h-[3px] overflow-hidden rounded-full bg-[#005CAA] motion-safe:transition-[width] motion-safe:duration-500 md:block"
+            style={{ width: `${progress}%` }}
           >
-            <div
-              className={`
-                absolute
-                inset-0
-                ${
-                  activeStep !== -1
-                    ? "animate-process-shine"
-                    : ""
-                }
-              `}
-            />
-            </div>
-
-          {/* Etapas */}
-
-          <div className="relative grid grid-cols-5 gap-6">
-
-            {steps.map((step, index) => {
-              const Icon = step.icon;
-
-              return (
-                <div
-                  key={step.title}
-                  onMouseEnter={() => setActiveStep(index)}
-                  onMouseLeave={() => setActiveStep(-1)}
-                  className="group flex flex-col items-center text-center"
-                >
-
-                  {/* Ícone */}
-
-                <div
-                  className={`
-                    relative
-                    z-10
-                    flex
-                    h-14
-                    w-14
-                    items-center
-                    justify-center
-                    rounded-full
-                    transition-all
-                    duration-500
-                    ${
-                      activeStep >= index
-                        ? `${step.theme.active} scale-110 shadow-lg`
-                        : step.theme.inactive
-                    }
-                  `}
-                >
-                  <Icon size={24} />
-                </div>
-
-                  {/* Título */}
-
-                  <h3 className="mt-5 text-[18px] font-bold text-slate-900">
-                    {step.title}
-                  </h3>
-
-                  {/* Texto */}
-
-                  <p className="mt-2 max-w-[170px] text-[14px] leading-6 text-slate-600">
-                    {step.description}
-                  </p>
-
-                </div>
-              );
-            })}
-
+            {activeStep >= 0 && (
+              <div className="animate-process-shine absolute inset-0 motion-reduce:hidden" />
+            )}
           </div>
 
+          <ol role="list" className="relative mx-auto grid max-w-lg gap-5 md:max-w-none md:grid-cols-5 md:gap-0">
+            {steps.map(({ icon: Icon, title, description, theme }, index) => (
+              <li
+                key={title}
+                onPointerEnter={(event) => {
+                  if (event.pointerType === "mouse") setActiveStep(index);
+                }}
+                onPointerLeave={() => setActiveStep(-1)}
+                className="relative grid min-w-0 grid-cols-[2.5rem_minmax(0,1fr)] items-start gap-3.5 before:absolute before:top-5 before:-bottom-10 before:left-5 before:w-px before:bg-slate-200 last:before:hidden md:flex md:flex-col md:items-center md:gap-0 md:px-2 md:text-center md:before:hidden"
+              >
+                <div
+                  className={`relative z-10 grid size-10 place-items-center rounded-full motion-safe:transition-[color,background-color,scale] motion-safe:duration-300 md:size-14 ${
+                    activeStep >= index ? `${theme.active} motion-safe:md:scale-105` : theme.inactive
+                  }`}
+                >
+                  <Icon aria-hidden="true" className="size-5 md:size-6" />
+                </div>
+                <div className="min-w-0 pt-1 md:pt-4">
+                  <h3 className="text-base leading-tight font-bold break-words text-slate-900 lg:text-lg">
+                    {title}
+                  </h3>
+                  <p className="mt-1 max-w-[33ch] text-base leading-relaxed text-slate-600 md:mt-2 md:max-w-[170px] md:text-sm md:leading-6">
+                    {description}
+                  </p>
+                </div>
+              </li>
+            ))}
+          </ol>
         </div>
-
       </Container>
     </section>
   );

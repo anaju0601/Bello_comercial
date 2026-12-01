@@ -36,7 +36,7 @@ const structureItems = [
 
 export default function Structure() {
   return (
-    <section id="estrutura" aria-labelledby="structure-title" className="bg-(--color-primary) py-16 lg:py-24">
+    <section id="estrutura" aria-labelledby="structure-title" className="bg-(--color-primary) py-12 sm:py-16 lg:py-24">
       <Container className="grid items-center gap-10 lg:grid-cols-[0.94fr_1.06fr] lg:gap-16">
         <div>
           <p className="text-sm font-bold uppercase tracking-[0.12em] text-blue-100 after:mt-4 after:block after:h-0.5 after:w-11 after:bg-blue-200">

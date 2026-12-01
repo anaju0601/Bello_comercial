@@ -56,24 +56,24 @@ const features = [
 
 export default function Differentials() {
   return (
-    <section className="bg-white py-14">
+    <section className="bg-white py-12 sm:py-14">
       <Container>
         <div className="mx-auto max-w-3xl text-center">
           <span className="text-sm font-bold uppercase tracking-widest text-[#005CAA]">
             POR QUE ESCOLHER A BELLO
           </span>
 
-          <h2 className="mt-3 text-[36px] font-bold text-slate-900">
+          <h2 className="mt-3 text-3xl leading-tight font-bold text-balance text-slate-900 sm:text-[36px]">
             Nossos Diferenciais
           </h2>
 
-          <p className="mt-6 text-[20px] leading-8 text-slate-600">
+          <p className="mt-4 text-base leading-relaxed text-balance text-slate-600 sm:mt-6 sm:text-[20px] sm:leading-8">
             Mais de 20 anos de experiência no mercado atacadista,
             sempre inovando para servir melhor.
           </p>
         </div>
 
-        <div className="mx-auto mt-10 grid max-w-4xl gap-5 lg:grid-cols-2">
+        <div className="mx-auto mt-7 grid max-w-4xl gap-3 sm:mt-10 sm:grid-cols-2 sm:gap-5">
           {features.map((feature) => {
             const Icon = feature.icon;
 
@@ -83,46 +83,50 @@ export default function Differentials() {
                 className={`
                   group
                   relative
+                  grid
+                  grid-cols-[2.5rem_minmax(0,1fr)]
+                  gap-3
                   overflow-hidden
                   rounded-2xl
                   border
                   border-slate-200
                   bg-white
-                  p-7
-                  transition-all
-                  duration-300
-                  ease-out
-                  hover:-translate-y-2
-                  hover:shadow-xl
+                  p-4
+                  lg:block
+                  lg:p-7
+                  motion-safe:transition-all
+                  motion-safe:duration-300
+                  motion-safe:hover:-translate-y-2
+                  hover:shadow-lg
                   ${feature.theme.border}
                 `}
               >
                 <div
                   className={`
-                    mb-6
                     flex
-                    h-14
-                    w-14
+                    size-10
                     items-center
                     justify-center
                     rounded-xl
-                    transition-all
-                    duration-300
-                    ease-out
-                    group-hover:scale-110
+                    lg:mb-6
+                    lg:size-14
+                    motion-safe:transition-transform
+                    motion-safe:duration-300
+                    motion-safe:group-hover:scale-110
                     ${feature.theme.icon}
                   `}
                 >
-                  <Icon size={24} strokeWidth={2.2} />
+                  <Icon size={22} strokeWidth={2} aria-hidden="true" />
                 </div>
 
-                <h3 className="text-[24px] font-bold text-slate-900">
-                  {feature.title}
-                </h3>
-
-                <p className="mt-4 text-[15px] leading-7 text-slate-600">
-                  {feature.description}
-                </p>
+                <div>
+                  <h3 className="text-lg leading-tight font-bold text-slate-900 lg:text-[24px]">
+                    {feature.title}
+                  </h3>
+                  <p className="mt-1.5 text-base leading-relaxed text-slate-600 lg:mt-4 lg:text-[15px] lg:leading-7">
+                    {feature.description}
+                  </p>
+                </div>
 
                 <div
                   className={`
@@ -133,10 +137,9 @@ export default function Differentials() {
                     w-full
                     origin-left
                     scale-x-0
-                    transition-transform
-                    duration-300
-                    ease-out
-                    group-hover:scale-x-100
+                    motion-safe:transition-transform
+                    motion-safe:duration-300
+                    motion-safe:group-hover:scale-x-100
                     ${feature.theme.accent}
                   `}
                 />

@@ -14,7 +14,7 @@ export default function Logo({ className = "" }: LogoProps) {
         width={1064}
         height={992}
         fetchPriority="high"
-        className="block h-16 w-auto shrink-0"
+        className="block h-12 w-auto shrink-0 lg:h-16"
       />
     </a>
   );

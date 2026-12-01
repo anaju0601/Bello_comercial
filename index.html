@@ -16,13 +16,14 @@
       }
     </style>
     <script>
+      const introParams = new URLSearchParams(location.search);
+      const replay = introParams.get("vinheta") === "rever";
       const review = "%MODE%" === "development" &&
-        ["normal", "slow"].includes(new URLSearchParams(location.search).get("intro-review"));
+        ["normal", "slow"].includes(introParams.get("intro-review"));
       let introSeen = false;
       try { introSeen = Boolean(sessionStorage.getItem("bello-intro-seen")); } catch {}
-      if ((review || !introSeen) &&
-          !matchMedia("(prefers-reduced-motion: reduce)").matches &&
-          !location.hash) {
+      if (!location.hash && (replay || ((review || !introSeen) &&
+          !matchMedia("(prefers-reduced-motion: reduce)").matches))) {
         const introState = document.documentElement.dataset;
         introState.brandIntro = "pending";
         window.setTimeout(() => {

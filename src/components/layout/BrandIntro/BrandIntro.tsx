@@ -15,14 +15,16 @@ export default function BrandIntro() {
     const mark = markRef.current;
     const target = document.querySelector<HTMLImageElement>("[data-brand-logo]");
     const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const params = new URLSearchParams(location.search);
+    const replay = params.get("vinheta") === "rever";
     const isReview = import.meta.env.DEV &&
-      ["normal", "slow"].includes(new URLSearchParams(location.search).get("intro-review") ?? "");
+      ["normal", "slow"].includes(params.get("intro-review") ?? "");
     if (isReview && !preference.matches && !location.hash && !root.dataset.brandIntro) {
       root.dataset.brandIntro = "pending";
     }
     const introState = root.dataset.brandIntro;
     if (introState !== "pending" && introState !== "deferred") return;
-    if (preference.matches || location.hash) {
+    if ((!replay && preference.matches) || location.hash) {
       delete root.dataset.brandIntro;
       return;
     }
@@ -50,7 +52,7 @@ export default function BrandIntro() {
     window.addEventListener("scroll", onScroll, { passive: true });
     const onResize = () => { if (started) finish(); };
     window.addEventListener("resize", onResize);
-    const onPreference = () => { if (preference.matches) finish(); };
+    const onPreference = () => { if (!replay && preference.matches) finish(); };
     preference.addEventListener("change", onPreference);
 
     async function start() {
@@ -72,7 +74,7 @@ export default function BrandIntro() {
         const origin = mark.getBoundingClientRect();
         const scale = destination.width / origin.width;
         const finalTransform = `translate(${destination.left - origin.left}px, ${destination.top - origin.top}px) scale(${scale})`;
-        const reviewSpeed = import.meta.env.DEV && new URLSearchParams(location.search).get("intro-review") === "slow" ? 4 : 1;
+        const reviewSpeed = import.meta.env.DEV && params.get("intro-review") === "slow" ? 4 : 1;
         function animate(element: Element, frames: Keyframe[], options: KeyframeAnimationOptions) {
           const animation = element.animate(frames, { fill: "both", ...options });
           animation.playbackRate = 1 / reviewSpeed;

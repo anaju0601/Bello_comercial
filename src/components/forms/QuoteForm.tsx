@@ -130,7 +130,7 @@ export default function QuoteForm() {
       aria-describedby={!canSend ? `${id}-availability` : undefined}
       noValidate
       onSubmit={handleSubmit}
-      className="min-w-0 bg-white p-6 sm:p-9 xl:p-12"
+      className="min-w-0 bg-white p-5 sm:p-9 xl:p-12"
     >
       <p className="mb-6 text-sm leading-6 text-slate-600">Os campos marcados com * são obrigatórios.</p>
 

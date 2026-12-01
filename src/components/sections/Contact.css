@@ -57,6 +57,16 @@
   color: var(--color-primary);
 }
 
+@media (max-width: 39.999rem) {
+  .contact-panel {
+    border-radius: 1.5rem;
+  }
+
+  .contact-panel__intro {
+    padding: 1.25rem 1.25rem 3.25rem;
+  }
+}
+
 @media (min-width: 64rem) {
   .contact-panel {
     grid-template-columns: minmax(0, 0.42fr) minmax(0, 0.58fr);

@@ -24,7 +24,7 @@ export default function Contact() {
     <section
       id={contactLink.href.slice(1)}
       aria-labelledby="contact-title"
-      className="bg-[#F6F9FF] py-16 lg:py-24"
+      className="bg-[#F6F9FF] py-12 sm:py-16 lg:py-24"
     >
       <Container>
         <div className="contact-panel">

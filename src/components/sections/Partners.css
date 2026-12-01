@@ -1,5 +1,5 @@
 .partners-marquee {
-  --partners-gap: 1rem;
+  --partners-gap: 0.625rem;
 }
 
 .partners-marquee__sequence {
@@ -9,6 +9,10 @@
 }
 
 @media (width >= 40rem) {
+  .partners-marquee {
+    --partners-gap: 1rem;
+  }
+
   .partners-marquee__sequence {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
@@ -24,51 +28,47 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .partners-marquee [data-copy="true"] {
-    display: none;
-  }
+.partners-marquee[data-animated="false"] [data-copy="true"] {
+  display: none;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .partners-marquee {
-    --partners-fade: clamp(0.75rem, 3vw, 2.5rem);
+.partners-marquee[data-animated="true"] {
+  --partners-fade: clamp(0.75rem, 3vw, 2.5rem);
 
-    container-type: inline-size;
-    overflow: hidden;
-    mask-image: linear-gradient(
-      to right,
-      transparent,
-      var(--color-white) var(--partners-fade),
-      var(--color-white) calc(100% - var(--partners-fade)),
-      transparent
-    );
-  }
+  container-type: inline-size;
+  overflow: hidden;
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    var(--color-white) var(--partners-fade),
+    var(--color-white) calc(100% - var(--partners-fade)),
+    transparent
+  );
 
-  .partners-marquee__track {
+  & .partners-marquee__track {
     display: flex;
     width: max-content;
     animation: partners-scroll var(--partners-duration) linear infinite;
   }
 
-  .partners-marquee__sequence {
+  & .partners-marquee__sequence {
     display: flex;
     flex: none;
     min-width: 100cqw;
     padding-inline-end: var(--partners-gap);
   }
 
-  .partners-marquee__sequence > li {
+  & .partners-marquee__sequence > li {
     flex: 1 0 clamp(8.5rem, 17vw, 11rem);
   }
 
-  .partners-marquee__track[data-paused="true"] {
+  & .partners-marquee__track[data-paused="true"] {
     animation-play-state: paused;
   }
 }
 
-@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
-  .partners-marquee:hover .partners-marquee__track {
+@media (hover: hover) and (pointer: fine) {
+  .partners-marquee[data-animated="true"]:hover .partners-marquee__track {
     animation-play-state: paused;
   }
 }

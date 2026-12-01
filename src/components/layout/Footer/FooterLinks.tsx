@@ -19,7 +19,7 @@ export default function FooterLinks({ title, icon: Icon, links }: FooterLinksPro
           <li key={href}>
             <a
               href={siteHref(href)}
-              className="inline-flex min-h-9 items-center rounded-sm py-1 text-sm wrap-anywhere text-white/85 hover:text-white hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              className="inline-flex min-h-11 items-center rounded-sm py-1 text-sm wrap-anywhere text-white/85 hover:text-white hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white lg:min-h-9"
             >
               {label}
             </a>
