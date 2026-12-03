@@ -1,0 +1,61 @@
+.institutional-hero { position: relative; isolation: isolate; overflow: hidden; background: #062d50; color: white; }
+.institutional-hero__layout { display: grid; grid-template-columns: minmax(0,.95fr) minmax(0,1.05fr); align-content: center; gap: 28px 48px; min-height: 620px; padding-block: 52px; }
+.institutional-hero__copy { position: relative; z-index: 2; min-width: 0; grid-column: 1; grid-row: 1; }
+.institutional-hero__badge { display: inline-flex; padding: 7px 15px; border: 1px solid #7eb5de; border-radius: 30px; color: #e0f2fe; font-size: 14px; font-weight: 600; }
+.institutional-hero h1 { max-width: 12ch; margin-top: 20px; font-size: clamp(42px,4.5vw,62px); font-weight: 800; line-height: 1.05; letter-spacing: -.045em; }
+.institutional-hero__copy > p { max-width: 47ch; margin-top: 20px; color: #e2edf7; font-size: 17px; line-height: 1.75; }
+.institutional-hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 26px; }
+.institutional-hero__actions a { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; padding: 12px 18px; border-radius: 12px; font-size: 14px; font-weight: 600; text-align: center; }
+.institutional-hero__primary { background: white; color: #004b8c; }
+.institutional-hero__primary:hover { background: #e0f2fe; }
+.institutional-hero__actions .institutional-hero__whatsapp { gap: 10px; color: white; background: #24834d; transition: background-color .2s ease; }
+.institutional-hero__actions .institutional-hero__whatsapp:hover { background: #1c6b3e; }
+.institutional-hero__whatsapp img { flex-shrink: 0; }
+.institutional-hero :focus-visible { outline: 2px solid white; outline-offset: 5px; }
+.institutional-hero__stats { position: relative; z-index: 2; grid-column: 1; grid-row: 2; }
+.institutional-hero__stats > div { gap: 16px; border-color: #ffffff40; }
+.institutional-hero__stats h3 { font-size: 22px; color: white; }
+.institutional-hero__stats p { font-size: 13px; line-height: 1.5; color: #d1e5f6; }
+.institutional-hero__stats svg { color: #9ed4fa; }
+
+/* The stage is anchored to the hero, not an inset card inside its Container. */
+.brand-showcase { position: absolute; inset: 0; z-index: 0; min-width: 0; margin: 0; --campaign-visibility: running; }
+.brand-showcase__stage { position: absolute; inset: 0; overflow: hidden; }
+.brand-showcase::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(90deg,#062d50 0%,#062d50 33%,#062d50f5 40%,#062d50bb 48%,#062d5040 60%,transparent 74%); }
+.brand-showcase__campaign { position: absolute; inset: 0 0 0 38%; overflow: hidden; opacity: 0; background: #062d50; animation: bello-campaign 72s linear infinite; animation-play-state: var(--campaign-visibility); }
+.brand-showcase__image { display: block; width: 100%; height: 100%; object-fit: cover; object-position: var(--image-position,center); }
+.brand-showcase__campaign[data-campaign="kitkat-chocolate"] .brand-showcase__image { position: absolute; right: 0; width: 135%; max-width: none; }
+.brand-showcase__brand { position: absolute; left: 32%; top: 8%; width: 25%; height: 19%; object-fit: contain; }
+.brand-showcase__brand--pilsner { left: 34%; top: 6%; width: 23%; height: 16%; padding: 10px 14px; border-radius: 12px; background: #ffffffed; }
+@keyframes bello-campaign { 0%,9.72%,100% { opacity: 1; } 11.11%,98.61% { opacity: 0; } }
+@media(max-width:1100px) {
+  .institutional-hero__layout { gap: 24px 28px; min-height: 580px; padding-block: 40px; }
+  .institutional-hero__stats h3 { font-size: 20px; }
+}
+@media(max-width:899px) {
+  .institutional-hero__layout { grid-template-columns: minmax(0,1fr); min-height: 0; gap: 0; padding-block: 32px 24px; }
+  .institutional-hero__copy { grid-column: 1; grid-row: 1; }
+  .institutional-hero h1 { max-width: 18ch; font-size: 48px; }
+  .institutional-hero__copy > p { max-width: 60ch; }
+  .brand-showcase { position: relative; inset: auto; grid-column: 1; grid-row: 2; height: 360px; width: calc(100% + 48px); margin: 24px -24px 0; }
+  .brand-showcase__campaign { inset: 0; }
+  .brand-showcase__image { object-position: var(--mobile-position,center); }
+  .brand-showcase__brand { left: 10%; top: 10%; width: 28%; }
+  .brand-showcase__brand--pilsner { left: 6%; top: 8%; height: 18%; padding: 6px 10px; }
+  .brand-showcase::after { background: linear-gradient(180deg,#062d50,transparent 22%,transparent 82%,#062d50); }
+  .institutional-hero__stats { grid-column: 1; grid-row: 3; margin-top: 16px; }
+}
+@media(max-width:639px) {
+  .institutional-hero__layout { padding-block: 28px 20px; }
+  .institutional-hero h1 { font-size: clamp(36px,10vw,46px); max-width: 13ch; }
+  .institutional-hero__copy > p { font-size: 16px; margin-top: 16px; }
+  .institutional-hero__actions { margin-top: 20px; gap: 10px 20px; }
+  .institutional-hero__primary { width: 100%; }
+  .institutional-hero__actions .institutional-hero__whatsapp { width: 100%; }
+  .brand-showcase { height: 310px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .brand-showcase__campaign, .brand-showcase__campaign img { animation: none; }
+  .brand-showcase__campaign { opacity: 0; }
+  .brand-showcase__campaign:first-child { opacity: 1; }
+}

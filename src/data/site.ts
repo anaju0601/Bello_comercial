@@ -16,8 +16,7 @@ export const contactChannels: ContactChannel[] = [
 ];
 
 export const quoteFormConfig = {
-  endpoint: "",
-  privacyPolicyUrl: "",
+  endpoint: "/api/quotes",
   privacyAcknowledgementText:
     "Li a Política de Privacidade e estou ciente do tratamento dos meus dados para esta solicitação.",
   marketingConsentText:

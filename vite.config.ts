@@ -7,6 +7,7 @@ import { resolve } from "node:path";
 let outputDirectory: string;
 
 export default defineConfig({
+  server: { proxy: { "/api": "http://127.0.0.1:3001" } },
   plugins: [
     react(),
     tailwindcss(),
@@ -22,6 +23,9 @@ export default defineConfig({
         const directory = resolve(outputDirectory, "catalogo");
         mkdirSync(directory, { recursive: true });
         copyFileSync(resolve(outputDirectory, "index.html"), resolve(directory, "index.html"));
+        const careersDirectory = resolve(outputDirectory, "trabalhe-conosco");
+        mkdirSync(careersDirectory, { recursive: true });
+        copyFileSync(resolve(outputDirectory, "index.html"), resolve(careersDirectory, "index.html"));
       },
     },
   ],

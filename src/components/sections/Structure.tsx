@@ -46,7 +46,7 @@ export default function Structure() {
             Estrutura que garante eficiência em cada entrega
           </h2>
           <p className="mt-5 max-w-[43ch] text-base leading-relaxed text-blue-50 lg:mt-6 lg:text-lg">
-            Investimos continuamente em tecnologia, logística e gestão para
+            Investimos continuamente em novos produtos, tecnologia, logística e gestão para
             oferecer um atendimento ágil, seguro e eficiente aos nossos clientes.
           </p>
         </div>

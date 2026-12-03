@@ -12,9 +12,10 @@ import Process from "./components/sections/Process";
 import Partners from "./components/sections/Partners";
 import Contact from "./components/sections/Contact";
 import "./styles/animations.css";
-import { isCatalogPath } from "./utils/siteNavigation";
+import { isCatalogPath, isCareersPath } from "./utils/siteNavigation";
 
 const CatalogPage = lazy(() => import("./features/catalog/CatalogPage"));
+const CareersPage = lazy(() => import("./features/careers/CareersPage"));
 
 export default function App() {
   const [serviceLocation, setServiceLocation] = useState("");
@@ -33,7 +34,7 @@ export default function App() {
         <Suspense fallback={<main className="min-h-[60vh] px-6 py-20" aria-busy="true"><p role="status">Carregando catálogo…</p></main>}>
           <CatalogPage />
         </Suspense>
-      ) : <main>
+      ) : isCareersPath() ? <Suspense fallback={<main className="min-h-[60vh] px-6 py-20"><p role="status">Carregando Trabalhe conosco…</p></main>}><CareersPage /></Suspense> : <main>
         <Hero />
         <Differentials />
         <Products />

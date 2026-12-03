@@ -4,6 +4,7 @@ import { quoteFormConfig } from "../../data/site";
 import { submitQuoteRequest } from "../../services/quoteRequests";
 import Button from "../ui/Button";
 import { inquiryMessage } from "../../utils/coverageInquiry";
+import { useFormAvailability } from "../../hooks/useFormAvailability";
 
 const fields = [
   { name: "fullName", label: "Nome completo", type: "text", autoComplete: "name", maxLength: 120 },
@@ -64,6 +65,9 @@ export default function QuoteForm({ serviceLocation, onServiceLocationChange, lo
   const sendingRef = useRef(false);
   const statusRef = useRef<HTMLDivElement>(null);
   const locationRef = useRef<HTMLInputElement>(null);
+  const websiteRef = useRef<HTMLInputElement>(null);
+  const availability = useFormAvailability("quote");
+  const privacyPolicyUrl = availability.privacyPolicyUrl;
 
   useEffect(() => {
     if (locationRequest === 0) return;
@@ -78,10 +82,10 @@ export default function QuoteForm({ serviceLocation, onServiceLocationChange, lo
   }, [locationRequest]);
 
   const hasPrivacyPolicy = Boolean(
-    quoteFormConfig.privacyPolicyUrl.trim() &&
+    privacyPolicyUrl.trim() &&
     quoteFormConfig.privacyAcknowledgementText.trim(),
   );
-  const canSend = Boolean(quoteFormConfig.endpoint.trim() && hasPrivacyPolicy);
+  const canSend = Boolean(availability.available && quoteFormConfig.endpoint.trim() && hasPrivacyPolicy);
   const isSending = status === "sending";
 
   function updateField(name: FieldName, value: string) {
@@ -132,7 +136,9 @@ export default function QuoteForm({ serviceLocation, onServiceLocationChange, lo
         message: inquiryMessage(values.message, serviceLocation),
         privacyAcknowledged,
         marketingOptIn,
-        privacyPolicyUrl: quoteFormConfig.privacyPolicyUrl,
+        privacyPolicyUrl,
+        formToken: availability.token,
+        website: websiteRef.current?.value || "",
       });
       setStatus("success");
     } catch (error) {
@@ -154,6 +160,9 @@ export default function QuoteForm({ serviceLocation, onServiceLocationChange, lo
       className="min-w-0 bg-white p-5 sm:p-9 xl:p-12"
     >
       <p className="mb-6 text-sm leading-6 text-slate-600">Os campos marcados com * são obrigatórios.</p>
+      <div aria-hidden="true" className="absolute -left-[10000px] h-0 overflow-hidden">
+        <label>Deixe este campo vazio<input ref={websiteRef} name="website" type="text" tabIndex={-1} autoComplete="off" /></label>
+      </div>
 
       <fieldset disabled={isSending} className="grid min-w-0 gap-x-5 gap-y-5 md:grid-cols-2">
         <legend className="sr-only">Dados para a solicitação de orçamento</legend>
@@ -244,9 +253,9 @@ export default function QuoteForm({ serviceLocation, onServiceLocationChange, lo
               />
               <div>
                 <label htmlFor={`${id}-privacy`}>{quoteFormConfig.privacyAcknowledgementText}</label>
-                {quoteFormConfig.privacyPolicyUrl.trim() && (
+                {privacyPolicyUrl.trim() && (
                   <a
-                    href={quoteFormConfig.privacyPolicyUrl}
+                    href={privacyPolicyUrl}
                     className="ml-1 inline-flex min-h-6 items-center rounded-sm font-semibold text-(--color-primary) underline focus-visible:outline-2 focus-visible:outline-offset-2"
                   >
                     Ler a Política de Privacidade

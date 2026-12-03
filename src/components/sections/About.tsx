@@ -1,5 +1,5 @@
 import Container from "../ui/Container";
-import aboutImage from "../../assets/images/products/sede.jpg";
+import OperationPhotos from "./OperationPhotos";
 
 import {
   Target,
@@ -13,7 +13,7 @@ const values = [
     icon: Target,
     title: "Missão",
     description:
-      "Oferecer soluções completas em distribuição, garantindo qualidade, agilidade e confiança para nossos clientes.",
+      "Oferecer uma solução de mix de produtos premium diferenciados e sempre atualizados no mercado para os nossos clientes.",
     theme: {
       icon: "bg-blue-50 text-blue-600",
       accent: "bg-blue-600",
@@ -24,7 +24,7 @@ const values = [
     icon: Eye,
     title: "Visão",
     description:
-      "Ser referência no mercado atacadista, reconhecida pela excelência em atendimento e inovação.",
+      "Ser referência no mercado de distribuição de produtos diferenciados e reconhecida pela excelência em atendimento e inovação.",
     theme: {
       icon: "bg-emerald-50 text-emerald-600",
       accent: "bg-emerald-600",
@@ -35,7 +35,7 @@ const values = [
     icon: Gem,
     title: "Valores",
     description:
-      "Ética, compromisso, transparência, respeito e foco no sucesso dos nossos parceiros.",
+      "Ética, compromisso, transparência, respeito e foco no sucesso dos nossos parceiros e da nossa equipe.",
     theme: {
       icon: "bg-amber-50 text-amber-500",
       accent: "bg-amber-500",
@@ -63,25 +63,7 @@ export default function About() {
 
           {/* Lado Esquerdo */}
 
-          <div className="relative lg:-mt-15">
-            <div className="aspect-[4/3] overflow-hidden rounded-[20px] shadow-md sm:aspect-[16/9] lg:aspect-auto lg:h-[450px] lg:rounded-[28px] lg:shadow-xl">
-              <img
-                src={aboutImage}
-                alt="Centro de distribuição da BELLO Comercial"
-                width={678}
-                height={452}
-                loading="lazy"
-                className="
-                  h-full
-                  w-full
-                  object-cover
-                  motion-safe:transition-transform
-                  motion-safe:duration-700
-                  motion-safe:hover:scale-105
-                "
-              />
-            </div>
-          </div>
+          <OperationPhotos />
 
           {/* Lado Direito */}
 
@@ -98,7 +80,7 @@ export default function About() {
             </h2>
 
             <p className="mt-4 max-w-prose text-base leading-relaxed text-slate-600 lg:mt-6 lg:text-[17px] lg:leading-8">
-              Fundada com o propósito de revolucionar o mercado atacadista,
+              Fundada com o propósito de revolucionar o mercado de distribuição,
               a BELLO Comercial consolidou-se como uma das principais
               distribuidoras da região, oferecendo soluções completas para
               lojistas e revendedores.

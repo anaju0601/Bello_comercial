@@ -12,7 +12,7 @@ const features = [
     icon: Package,
     title: "Grande Variedade",
     description:
-      "Mais de 10.000 produtos nacionais e importados para atender todas as necessidades do seu negócio.",
+      "Produtos nacionais e importados para atender às necessidades do seu negócio.",
     theme: {
       icon: "bg-blue-50 text-blue-600",
       accent: "bg-blue-600",
@@ -45,7 +45,7 @@ const features = [
     icon: Truck,
     title: "Entrega Rápida",
     description:
-      "Logística eficiente com frota própria para entregas ágeis e seguras.",
+      "Logística eficiente para entregas ágeis e seguras.",
     theme: {
       icon: "bg-amber-50 text-amber-500",
       accent: "bg-amber-500",
@@ -68,7 +68,7 @@ export default function Differentials() {
           </h2>
 
           <p className="mt-4 text-base leading-relaxed text-balance text-slate-600 sm:mt-6 sm:text-[20px] sm:leading-8">
-            Mais de 20 anos de experiência no mercado atacadista,
+            Mais de 20 anos de experiência no mercado de distribuição,
             sempre inovando para servir melhor.
           </p>
         </div>

@@ -11,13 +11,14 @@ import Navigation from "./Navigation";
 export default function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200 bg-white">
-      <Container className="flex h-(--site-header-height) items-center justify-between gap-2 max-sm:px-4">
+      <Container className="flex h-(--site-header-height) items-center justify-between gap-1 sm:gap-2 max-sm:px-4">
         <Logo />
 
-        <Navigation className="hidden items-center gap-8 lg:flex" />
+        <Navigation className="hidden items-center gap-4 lg:flex xl:gap-8" />
 
-        <div className="flex items-center gap-2">
-          <Button href={siteHref(contactLink.href)} className="min-h-11 text-center max-lg:px-3">{company.cta}</Button>
+        <div className="flex shrink-0 items-center gap-1 sm:gap-2">
+          <Button href="/trabalhe-conosco" variant="secondary" className="min-h-11 shrink-0 text-center max-lg:px-3 max-sm:w-[4.75rem] max-sm:px-2 max-sm:py-2 max-sm:text-xs max-sm:leading-tight">Trabalhe conosco</Button>
+          <Button href={siteHref(contactLink.href)} className="min-h-11 shrink-0 text-center max-lg:px-3 max-sm:w-[5.25rem] max-sm:px-2 max-sm:py-2 max-sm:text-xs max-sm:leading-tight">{company.cta}</Button>
           <MobileMenu />
         </div>
       </Container>

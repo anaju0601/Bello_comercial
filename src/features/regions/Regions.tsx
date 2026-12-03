@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { CSSProperties, KeyboardEvent, PointerEvent } from "react";
-import { ArrowLeft, ArrowRight, LocateFixed, Minus, Pause, Play, Plus, Search, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, LocateFixed, Minus, Plus, Search, X } from "lucide-react";
 import Container from "../../components/ui/Container";
 import { boundsOf, citiesForMarkers, cityById, clusterMarkers, makeCamera, markerById, markerPoints, markers, searchCities, statePaths, states } from "./mapModel";
 import type { Bounds, MapNode, Marker } from "./mapModel";
@@ -29,7 +29,6 @@ export default function Regions({ onConsultLocation }: { onConsultLocation: (loc
   const [entered, setEntered] = useState(false);
   const [inView, setInView] = useState(false);
   const [pageVisible, setPageVisible] = useState(true);
-  const [paused, setPaused] = useState(false);
   const [dragging, setDragging] = useState(false);
   const [focusedIndex, setFocusedIndex] = useState(0);
   const canvas = useRef<HTMLDivElement>(null);
@@ -201,9 +200,9 @@ export default function Regions({ onConsultLocation }: { onConsultLocation: (loc
         </div>
 
         <p className="regions-guide">Digite o nome da sua cidade ou clique nas luzes para escolher em uma lista.</p>
-        <div className={`regions-scene ${entered ? "is-entered" : ""} ${paused || !inView || !pageVisible ? "is-paused" : ""} ${selection ? "has-selection" : ""} ${dragging ? "is-dragging" : ""}`} data-panel-side={panelSide}>
+        <div className={`regions-scene ${entered ? "is-entered" : ""} ${!inView || !pageVisible ? "is-paused" : ""} ${selection ? "has-selection" : ""} ${dragging ? "is-dragging" : ""}`} data-panel-side={panelSide}>
           <div ref={canvas} className="regions-canvas">
-            <div className="regions-map-top"><span><i />Localizações históricas</span><button type="button" onClick={() => setPaused(!paused)} aria-pressed={paused} aria-label={paused ? "Retomar efeitos do mapa" : "Pausar efeitos do mapa"}>{paused ? <Play size={15} /> : <Pause size={15} />}</button></div>
+            <div className="regions-map-top"><span><i />Localizações históricas</span></div>
             <svg className="regions-map" viewBox={`0 0 ${size.width} ${size.height}`} role="group" aria-label="Mapa interativo de localizações históricas da BELLO" aria-describedby="regions-map-help" onPointerDown={startDrag} onPointerMove={moveDrag} onPointerUp={stopDrag} onPointerCancel={stopDrag}>
               <defs><radialGradient id="regions-light"><stop offset="0" stopColor="#bfe9ff" stopOpacity=".45" /><stop offset=".2" stopColor="#429fe3" stopOpacity=".2" /><stop offset="1" stopColor="#429fe3" stopOpacity="0" /></radialGradient></defs>
               <g className="regions-camera" style={{ transform: `matrix(${camera.scale},0,0,${camera.scale},${-camera.x * camera.scale},${-camera.y * camera.scale})` }}>

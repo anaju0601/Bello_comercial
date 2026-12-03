@@ -26,6 +26,7 @@ dist-ssr
 # Local credentials
 .env
 .env.*
+!.env.example
 
 # Local animation reviews and superseded masks
 docs/referencias/*.webm

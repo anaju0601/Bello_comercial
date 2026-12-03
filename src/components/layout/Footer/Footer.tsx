@@ -46,7 +46,7 @@ export default function Footer() {
 
         <div className="mt-5 space-y-1 border-t border-white/25 pt-4 text-sm leading-5 text-white/85">
           <p>© {new Date().getFullYear()} {company.name}. Todos os direitos reservados.</p>
-          <p>Desenvolvido por <span className="font-medium text-white">Ana Júlia Morais Moreira</span></p>
+          <p>Desenvolvido por <span className="font-medium text-white">DELISMART</span></p>
         </div>
       </Container>
     </footer>

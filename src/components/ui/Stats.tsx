@@ -13,8 +13,8 @@ export default function Stats() {
 
       <StatCard
         icon={<Package size={18} />}
-        value="+10.000"
-        label="Produtos"
+        value="Variedade"
+        label="Produtos nacionais e importados"
       />
 
       <StatCard

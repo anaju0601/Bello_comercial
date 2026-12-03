@@ -7,13 +7,17 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "api": "node --env-file-if-exists=.env server/index.mjs",
+    "test:forms": "node --test server/forms.test.mjs"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.2",
+    "busboy": "^1.6.0",
     "clsx": "^2.1.1",
     "framer-motion": "^12.42.2",
     "lucide-react": "^1.23.0",
+    "nodemailer": "^10.6.3",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
     "tailwindcss": "^4.3.2"

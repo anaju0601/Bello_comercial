@@ -1,0 +1,26 @@
+.operation-photos { position: relative; min-width: 0; height: 700px; }
+.operation-photos__item { position: absolute; margin: 0; overflow: hidden; border-radius: 16px; box-shadow: 0 12px 30px -22px #07345880; background: #edf2f6; }
+.operation-photos__item img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.operation-photos__item--main { top: 5%; left: 0; width: 95%; height: 46%; z-index: 1; border-radius: 22px; }
+.operation-photos__item--chocolates { top: 46%; left: 0; width: 57%; height: 30%; z-index: 2; border: 5px solid white; }
+.operation-photos__item--loading { top: 42%; right: 0; width: 47%; height: 29%; z-index: 3; border: 5px solid white; }
+.operation-photos__item--pilsner { bottom: 0; right: 0; width: 61%; height: 29%; z-index: 4; border: 5px solid white; }
+.operation-photos__item--facade { bottom: 2%; left: 0; width: 37%; height: 21%; z-index: 3; }
+@media(min-width:1024px) and (max-width:1199px) { .operation-photos { height: 660px; } }
+@media(max-width:1023px) {
+  .operation-photos { height: auto; display: grid; grid-template-columns: repeat(12,minmax(0,1fr)); gap: 12px; padding-bottom: 8px; }
+  .operation-photos__item { position: relative; inset: auto; width: auto; height: auto; border: 0; border-radius: 16px; }
+  .operation-photos__item--main { grid-column: 1 / -1; aspect-ratio: 1.85; }
+  .operation-photos__item--chocolates { grid-column: 1 / 8; aspect-ratio: 1.45; }
+  .operation-photos__item--loading { grid-column: 8 / -1; aspect-ratio: 1.03; margin-top: 20px; }
+  .operation-photos__item--pilsner { grid-column: 5 / -1; grid-row: 3; aspect-ratio: 1.7; }
+  .operation-photos__item--facade { grid-column: 1 / 5; grid-row: 3; aspect-ratio: 1.03; align-self: end; }
+}
+@media(max-width:479px) {
+  .operation-photos { gap: 12px; }
+  .operation-photos__item--main { aspect-ratio: 1.3; }
+  .operation-photos__item--chocolates { grid-column: 1 / -1; aspect-ratio: 1.6; }
+  .operation-photos__item--loading { grid-column: 1 / -1; margin: 0 0 0 20px; aspect-ratio: 1.45; }
+  .operation-photos__item--pilsner { grid-column: 1 / -1; grid-row: auto; aspect-ratio: 1.6; }
+  .operation-photos__item--facade { grid-column: 1 / -1; grid-row: auto; margin-right: 32px; aspect-ratio: 1.65; }
+}
